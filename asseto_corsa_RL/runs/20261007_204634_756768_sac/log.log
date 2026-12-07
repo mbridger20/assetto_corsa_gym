@@ -1,0 +1,600 @@
+2026-10-07 20:46:34,776[INFO] common.misc OS: Windows-10-10.0.26200-SP0 10.0.26200
+Python: 3.9.25
+PyTorch: 2.0.1+cu118
+GPU Enabled: True
+Numpy: 1.23.3
+Gym: 0.21.0
+
+2026-10-07 20:46:34,783[INFO] __main__ work_dir: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac
+2026-10-07 20:46:34,789[INFO] AssettoCorsaEnv.ac_env Setting track monza
+2026-10-07 20:46:34,790[WARNING] AssettoCorsaEnv.ac_client Controls will be executed locally and not by the server
+2026-10-07 20:46:34,939[INFO] AssettoCorsaEnv.track Track loaded from: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\generated\AssettoCorsaConfigs\tracks\monza.csv Found 3760 segments downsampled by 10= 376 segments
+2026-10-07 20:46:34,939[INFO] AssettoCorsaEnv.reference_lap Reference Lap. Loading: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\generated\AssettoCorsaConfigs\tracks\monza-centerline.csv
+2026-10-07 20:46:34,946[INFO] AssettoCorsaEnv.reference_lap Calculating curvature
+2026-10-07 20:46:35,017[INFO] AssettoCorsaEnv.sensors_ray_casting spatial_hash len 60
+2026-10-07 20:46:35,021[INFO] AssettoCorsaEnv.ac_env Adding previous obs to state 25*3 = 100
+2026-10-07 20:46:35,021[INFO] AssettoCorsaEnv.ac_env state_dim 125
+2026-10-07 20:46:35,021[INFO] AssettoCorsaEnv.ac_env action_space: Box([-1. -1. -1.], [1. 1. 1.], (3,), float32)
+2026-10-07 20:46:35,029[INFO] __main__ device: cuda
+2026-10-07 20:46:35,224[INFO] discor.replay_buffer Replay buffer initialized for 200000 samples
+2026-10-07 20:46:35,228[INFO] discor.agent num_steps: 10000
+2026-10-07 20:46:35,228[INFO] discor.agent batch_size: 128
+2026-10-07 20:46:35,228[INFO] discor.agent update_interval: 1
+2026-10-07 20:46:35,229[INFO] discor.agent start_steps: 2000
+2026-10-07 20:46:35,229[INFO] discor.agent log_interval: 10
+2026-10-07 20:46:35,229[INFO] discor.agent eval_interval: 0
+2026-10-07 20:46:35,229[INFO] discor.agent num_eval_episodes: 1
+2026-10-07 20:46:35,229[INFO] discor.agent seed: 0
+2026-10-07 20:46:35,229[INFO] discor.agent gamma: 0.992
+2026-10-07 20:46:35,229[INFO] discor.agent nstep: 3
+2026-10-07 20:46:35,229[INFO] discor.agent memory_size: 200000
+2026-10-07 20:46:35,230[INFO] AssettoCorsaEnv.ac_env Reset AC. Episode 1 total_steps: 0
+2026-10-07 20:46:35,370[INFO] AssettoCorsaEnv.ac_client sending reset to simulation management server
+2026-10-07 20:46:42,709[INFO] AssettoCorsaEnv.ac_env Saved raw data to: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\\laps\/20261007_204642.686_states.parquet
+2026-10-07 20:46:42,711[INFO] AssettoCorsaEnv.ac_env total_steps: 154 ep_steps: 151 ep_reward:  -99.4 LapDist: 5501.86 packages lost 0 BestLap: 0.0
+2026-10-07 20:46:42,711[INFO] AssettoCorsaEnv.ac_env LapNo_0:   0.00
+2026-10-07 20:46:42,711[INFO] AssettoCorsaEnv.ac_env ep_bestLapTime:   0.00
+2026-10-07 20:46:42,712[INFO] AssettoCorsaEnv.ac_env speed_mean:   0.82 speed_max:   2.12 max_abs_gap:   4.03 ep_laps: 1
+2026-10-07 20:46:42,712[INFO] AssettoCorsaEnv.ac_env dt avr: 0.040 std: 0.001 min: 0.039 max: 0.042
+2026-10-07 20:46:42,716[INFO] discor.agent new best lap time 0.0
+2026-10-07 20:46:42,725[INFO] discor.agent saved models to C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\model\best_lap_time
+2026-10-07 20:46:42,725[INFO] discor.agent new best reward -99.44332506069702
+2026-10-07 20:46:42,732[INFO] discor.agent saved models to C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\model\best_reward
+2026-10-07 20:46:42,733[INFO] discor.agent Avr step time: 0.040s, actions: 0.0001s, update: 0.000s
+2026-10-07 20:46:42,733[INFO] discor.agent Max step time: 0.119s, actions: 0.0005s, update: 0.000s
+2026-10-07 20:46:42,733[INFO] discor.agent std step time: 0.008s, actions: 0.0000s, update: 0.000s
+2026-10-07 20:46:42,733[INFO] discor.agent step_perf_> thres: 50 / 151
+2026-10-07 20:46:42,735[INFO] discor.agent Episode done. Took 7.49s.  Steps per episode: 151. Buffer size: 151 fps: 20.17
+2026-10-07 20:46:42,735[INFO] AssettoCorsaEnv.ac_env Reset AC. Episode 2 total_steps: 154
+2026-10-07 20:46:42,735[INFO] AssettoCorsaEnv.ac_client sending reset to simulation management server
+2026-10-07 20:46:58,459[INFO] AssettoCorsaEnv.ac_env Saved raw data to: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\\laps\/20261007_204658.440_states.parquet
+2026-10-07 20:46:58,461[INFO] AssettoCorsaEnv.ac_env total_steps: 512 ep_steps: 355 ep_reward: -103.5 LapDist: 5480.45 packages lost 0 BestLap: 0.0
+2026-10-07 20:46:58,461[INFO] AssettoCorsaEnv.ac_env LapNo_0:   0.00
+2026-10-07 20:46:58,461[INFO] AssettoCorsaEnv.ac_env ep_bestLapTime:   0.00
+2026-10-07 20:46:58,461[INFO] AssettoCorsaEnv.ac_env speed_mean:   0.77 speed_max:   3.10 max_abs_gap:   4.03 ep_laps: 1
+2026-10-07 20:46:58,461[INFO] AssettoCorsaEnv.ac_env dt avr: 0.041 std: 0.005 min: 0.039 max: 0.117
+2026-10-07 20:46:58,466[INFO] discor.agent Avr step time: 0.040s, actions: 0.0001s, update: 0.000s
+2026-10-07 20:46:58,466[INFO] discor.agent Max step time: 0.143s, actions: 0.0007s, update: 0.000s
+2026-10-07 20:46:58,466[INFO] discor.agent std step time: 0.007s, actions: 0.0000s, update: 0.000s
+2026-10-07 20:46:58,466[INFO] discor.agent step_perf_> thres: 121 / 355
+2026-10-07 20:46:58,468[INFO] discor.agent Episode done. Took 15.73s.  Steps per episode: 355. Buffer size: 506 fps: 22.57
+2026-10-07 20:46:58,468[INFO] AssettoCorsaEnv.ac_env Reset AC. Episode 3 total_steps: 512
+2026-10-07 20:46:58,468[INFO] AssettoCorsaEnv.ac_client sending reset to simulation management server
+2026-10-07 20:47:09,873[INFO] AssettoCorsaEnv.ac_env Saved raw data to: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\\laps\/20261007_204709.859_states.parquet
+2026-10-07 20:47:09,875[INFO] AssettoCorsaEnv.ac_env total_steps: 768 ep_steps: 253 ep_reward: -104.0 LapDist: 5458.72 packages lost 0 BestLap: 0.0
+2026-10-07 20:47:09,875[INFO] AssettoCorsaEnv.ac_env LapNo_0:   0.00
+2026-10-07 20:47:09,875[INFO] AssettoCorsaEnv.ac_env ep_bestLapTime:   0.00
+2026-10-07 20:47:09,875[INFO] AssettoCorsaEnv.ac_env speed_mean:   0.88 speed_max:   5.23 max_abs_gap:   4.06 ep_laps: 1
+2026-10-07 20:47:09,876[INFO] AssettoCorsaEnv.ac_env dt avr: 0.040 std: 0.001 min: 0.039 max: 0.042
+2026-10-07 20:47:09,880[INFO] discor.agent Avr step time: 0.040s, actions: 0.0001s, update: 0.000s
+2026-10-07 20:47:09,880[INFO] discor.agent Max step time: 0.052s, actions: 0.0002s, update: 0.000s
+2026-10-07 20:47:09,880[INFO] discor.agent std step time: 0.004s, actions: 0.0000s, update: 0.000s
+2026-10-07 20:47:09,882[INFO] discor.agent step_perf_> thres: 86 / 253
+2026-10-07 20:47:09,884[INFO] discor.agent Episode done. Took 11.41s.  Steps per episode: 253. Buffer size: 759 fps: 22.17
+2026-10-07 20:47:09,884[INFO] AssettoCorsaEnv.ac_env Reset AC. Episode 4 total_steps: 768
+2026-10-07 20:47:09,884[INFO] AssettoCorsaEnv.ac_client sending reset to simulation management server
+2026-10-07 20:47:21,074[INFO] AssettoCorsaEnv.ac_env Race stopped. Speed too low
+2026-10-07 20:47:21,092[INFO] AssettoCorsaEnv.ac_env Saved raw data to: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\\laps\/20261007_204721.079_states.parquet
+2026-10-07 20:47:21,094[INFO] AssettoCorsaEnv.ac_env total_steps: 1018 ep_steps: 247 ep_reward:  -79.9 LapDist: 5429.56 packages lost 0 BestLap: 0.0
+2026-10-07 20:47:21,094[INFO] AssettoCorsaEnv.ac_env LapNo_0:   0.00
+2026-10-07 20:47:21,094[INFO] AssettoCorsaEnv.ac_env ep_bestLapTime:   0.00
+2026-10-07 20:47:21,095[INFO] AssettoCorsaEnv.ac_env speed_mean:   0.09 speed_max:   0.55 max_abs_gap:   1.85 ep_laps: 1
+2026-10-07 20:47:21,095[INFO] AssettoCorsaEnv.ac_env dt avr: 0.040 std: 0.001 min: 0.039 max: 0.042
+2026-10-07 20:47:21,099[INFO] discor.agent new best reward -79.86384158830899
+2026-10-07 20:47:21,106[INFO] discor.agent saved models to C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\model\best_reward
+2026-10-07 20:47:21,108[INFO] discor.agent Avr step time: 0.040s, actions: 0.0001s, update: 0.000s
+2026-10-07 20:47:21,108[INFO] discor.agent Max step time: 0.051s, actions: 0.0001s, update: 0.000s
+2026-10-07 20:47:21,108[INFO] discor.agent std step time: 0.004s, actions: 0.0000s, update: 0.000s
+2026-10-07 20:47:21,108[INFO] discor.agent step_perf_> thres: 82 / 247
+2026-10-07 20:47:21,110[INFO] discor.agent Episode done. Took 11.21s.  Steps per episode: 247. Buffer size: 1006 fps: 22.02
+2026-10-07 20:47:21,110[INFO] AssettoCorsaEnv.ac_env Reset AC. Episode 5 total_steps: 1018
+2026-10-07 20:47:21,110[INFO] AssettoCorsaEnv.ac_client sending reset to simulation management server
+2026-10-07 20:47:27,059[INFO] AssettoCorsaEnv.ac_env Saved raw data to: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\\laps\/20261007_204727.049_states.parquet
+2026-10-07 20:47:27,060[INFO] AssettoCorsaEnv.ac_env total_steps: 1136 ep_steps: 115 ep_reward:  -43.6 LapDist: 5406.95 packages lost 0 BestLap: 0.0
+2026-10-07 20:47:27,060[INFO] AssettoCorsaEnv.ac_env LapNo_0:   0.00
+2026-10-07 20:47:27,060[INFO] AssettoCorsaEnv.ac_env ep_bestLapTime:   0.00
+2026-10-07 20:47:27,062[INFO] AssettoCorsaEnv.ac_env speed_mean:   1.73 speed_max:   5.50 max_abs_gap:   4.06 ep_laps: 1
+2026-10-07 20:47:27,062[INFO] AssettoCorsaEnv.ac_env dt avr: 0.040 std: 0.001 min: 0.039 max: 0.042
+2026-10-07 20:47:27,066[INFO] discor.agent new best reward -43.55211636345299
+2026-10-07 20:47:27,073[INFO] discor.agent saved models to C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\model\best_reward
+2026-10-07 20:47:27,074[INFO] discor.agent Avr step time: 0.040s, actions: 0.0001s, update: 0.000s
+2026-10-07 20:47:27,074[INFO] discor.agent Max step time: 0.048s, actions: 0.0001s, update: 0.000s
+2026-10-07 20:47:27,074[INFO] discor.agent std step time: 0.004s, actions: 0.0000s, update: 0.000s
+2026-10-07 20:47:27,074[INFO] discor.agent step_perf_> thres: 39 / 115
+2026-10-07 20:47:27,076[INFO] discor.agent Episode done. Took 5.96s.  Steps per episode: 115. Buffer size: 1121 fps: 19.31
+2026-10-07 20:47:27,077[INFO] AssettoCorsaEnv.ac_env Reset AC. Episode 6 total_steps: 1136
+2026-10-07 20:47:27,077[INFO] AssettoCorsaEnv.ac_client sending reset to simulation management server
+2026-10-07 20:47:32,146[INFO] AssettoCorsaEnv.ac_env Saved raw data to: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\\laps\/20261007_204732.136_states.parquet
+2026-10-07 20:47:32,147[INFO] AssettoCorsaEnv.ac_env total_steps: 1233 ep_steps: 94 ep_reward:  -14.3 LapDist: 5384.77 packages lost 0 BestLap: 0.0
+2026-10-07 20:47:32,147[INFO] AssettoCorsaEnv.ac_env LapNo_0:   0.00
+2026-10-07 20:47:32,148[INFO] AssettoCorsaEnv.ac_env ep_bestLapTime:   0.00
+2026-10-07 20:47:32,148[INFO] AssettoCorsaEnv.ac_env speed_mean:   2.71 speed_max:   8.09 max_abs_gap:   4.19 ep_laps: 1
+2026-10-07 20:47:32,148[INFO] AssettoCorsaEnv.ac_env dt avr: 0.040 std: 0.001 min: 0.039 max: 0.042
+2026-10-07 20:47:32,151[INFO] discor.agent new best reward -14.267062287227846
+2026-10-07 20:47:32,158[INFO] discor.agent saved models to C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\model\best_reward
+2026-10-07 20:47:32,159[INFO] discor.agent Avr step time: 0.040s, actions: 0.0001s, update: 0.000s
+2026-10-07 20:47:32,159[INFO] discor.agent Max step time: 0.048s, actions: 0.0001s, update: 0.000s
+2026-10-07 20:47:32,159[INFO] discor.agent std step time: 0.004s, actions: 0.0000s, update: 0.000s
+2026-10-07 20:47:32,159[INFO] discor.agent step_perf_> thres: 31 / 94
+2026-10-07 20:47:32,161[INFO] discor.agent Episode done. Took 5.07s.  Steps per episode: 94. Buffer size: 1215 fps: 18.52
+2026-10-07 20:47:32,161[INFO] AssettoCorsaEnv.ac_env Reset AC. Episode 7 total_steps: 1233
+2026-10-07 20:47:32,161[INFO] AssettoCorsaEnv.ac_client sending reset to simulation management server
+2026-10-07 20:47:40,206[INFO] AssettoCorsaEnv.ac_env Saved raw data to: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\\laps\/20261007_204740.188_states.parquet
+2026-10-07 20:47:40,208[INFO] AssettoCorsaEnv.ac_env total_steps: 1404 ep_steps: 168 ep_reward:  -15.1 LapDist: 5363.83 packages lost 0 BestLap: 0.0
+2026-10-07 20:47:40,208[INFO] AssettoCorsaEnv.ac_env LapNo_0:   0.00
+2026-10-07 20:47:40,208[INFO] AssettoCorsaEnv.ac_env ep_bestLapTime:   0.00
+2026-10-07 20:47:40,208[INFO] AssettoCorsaEnv.ac_env speed_mean:   1.65 speed_max:   6.53 max_abs_gap:   4.13 ep_laps: 1
+2026-10-07 20:47:40,209[INFO] AssettoCorsaEnv.ac_env dt avr: 0.040 std: 0.001 min: 0.039 max: 0.042
+2026-10-07 20:47:40,214[INFO] discor.agent Avr step time: 0.040s, actions: 0.0000s, update: 0.000s
+2026-10-07 20:47:40,214[INFO] discor.agent Max step time: 0.045s, actions: 0.0001s, update: 0.000s
+2026-10-07 20:47:40,215[INFO] discor.agent std step time: 0.003s, actions: 0.0000s, update: 0.000s
+2026-10-07 20:47:40,215[INFO] discor.agent step_perf_> thres: 56 / 168
+2026-10-07 20:47:40,217[INFO] discor.agent Episode done. Took 8.05s.  Steps per episode: 168. Buffer size: 1383 fps: 20.86
+2026-10-07 20:47:40,217[INFO] AssettoCorsaEnv.ac_env Reset AC. Episode 8 total_steps: 1404
+2026-10-07 20:47:40,217[INFO] AssettoCorsaEnv.ac_client sending reset to simulation management server
+2026-10-07 20:48:00,255[INFO] AssettoCorsaEnv.ac_env Saved raw data to: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\\laps\/20261007_204800.232_states.parquet
+2026-10-07 20:48:00,257[INFO] AssettoCorsaEnv.ac_env total_steps: 1874 ep_steps: 467 ep_reward:   -1.5 LapDist: 5359.43 packages lost 0 BestLap: 0.0
+2026-10-07 20:48:00,257[INFO] AssettoCorsaEnv.ac_env LapNo_0:   0.00
+2026-10-07 20:48:00,257[INFO] AssettoCorsaEnv.ac_env ep_bestLapTime:   0.00
+2026-10-07 20:48:00,257[INFO] AssettoCorsaEnv.ac_env speed_mean:   1.44 speed_max:   9.66 max_abs_gap:   4.19 ep_laps: 1
+2026-10-07 20:48:00,258[INFO] AssettoCorsaEnv.ac_env dt avr: 0.040 std: 0.001 min: 0.039 max: 0.042
+2026-10-07 20:48:00,261[INFO] discor.agent new best reward -1.4895946359145862
+2026-10-07 20:48:00,269[INFO] discor.agent saved models to C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\model\best_reward
+2026-10-07 20:48:00,271[INFO] discor.agent Avr step time: 0.040s, actions: 0.0000s, update: 0.000s
+2026-10-07 20:48:00,271[INFO] discor.agent Max step time: 0.046s, actions: 0.0002s, update: 0.000s
+2026-10-07 20:48:00,271[INFO] discor.agent std step time: 0.003s, actions: 0.0000s, update: 0.000s
+2026-10-07 20:48:00,271[INFO] discor.agent step_perf_> thres: 157 / 467
+2026-10-07 20:48:00,272[INFO] discor.agent Episode done. Took 20.04s.  Steps per episode: 467. Buffer size: 1850 fps: 23.30
+2026-10-07 20:48:00,274[INFO] AssettoCorsaEnv.ac_env Reset AC. Episode 9 total_steps: 1874
+2026-10-07 20:48:00,274[INFO] AssettoCorsaEnv.ac_client sending reset to simulation management server
+2026-10-07 20:48:07,593[INFO] discor.agent checkpointing model 2000 steps
+2026-10-07 20:48:07,603[INFO] discor.agent saved models to C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\model\checkpoints\step_00002000
+2026-10-07 20:48:07,887[INFO] AssettoCorsaEnv.ac_env Saved raw data to: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\\laps\/20261007_204807.866_states.parquet
+2026-10-07 20:48:07,889[INFO] AssettoCorsaEnv.ac_env total_steps: 2030 ep_steps: 153 ep_reward:  -10.6 LapDist: 5336.89 packages lost 0 BestLap: 0.0
+2026-10-07 20:48:07,890[INFO] AssettoCorsaEnv.ac_env LapNo_0:   0.00
+2026-10-07 20:48:07,890[INFO] AssettoCorsaEnv.ac_env ep_bestLapTime:   0.00
+2026-10-07 20:48:07,890[INFO] AssettoCorsaEnv.ac_env speed_mean:   1.36 speed_max:   6.42 max_abs_gap:   4.17 ep_laps: 1
+2026-10-07 20:48:07,890[INFO] AssettoCorsaEnv.ac_env dt avr: 0.040 std: 0.001 min: 0.039 max: 0.042
+2026-10-07 20:48:07,899[INFO] discor.agent Avr step time: 0.041s, actions: 0.0007s, update: 0.001s
+2026-10-07 20:48:07,899[INFO] discor.agent Max step time: 0.226s, actions: 0.0876s, update: 0.126s
+2026-10-07 20:48:07,899[INFO] discor.agent std step time: 0.015s, actions: 0.0071s, update: 0.010s
+2026-10-07 20:48:07,901[INFO] discor.agent step_perf_> thres: 51 / 153
+2026-10-07 20:48:07,905[INFO] discor.agent Episode done. Took 7.63s.  Steps per episode: 153. Buffer size: 2003 fps: 20.06
+2026-10-07 20:48:07,905[INFO] AssettoCorsaEnv.ac_env Reset AC. Episode 10 total_steps: 2030
+2026-10-07 20:48:07,906[INFO] AssettoCorsaEnv.ac_client sending reset to simulation management server
+2026-10-07 20:48:16,575[INFO] AssettoCorsaEnv.ac_env Saved raw data to: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\\laps\/20261007_204816.558_states.parquet
+2026-10-07 20:48:16,576[INFO] AssettoCorsaEnv.ac_env total_steps: 2216 ep_steps: 183 ep_reward:   -4.9 LapDist: 5320.68 packages lost 0 BestLap: 0.0
+2026-10-07 20:48:16,576[INFO] AssettoCorsaEnv.ac_env LapNo_0:   0.00
+2026-10-07 20:48:16,577[INFO] AssettoCorsaEnv.ac_env ep_bestLapTime:   0.00
+2026-10-07 20:48:16,577[INFO] AssettoCorsaEnv.ac_env speed_mean:   1.94 speed_max:   6.10 max_abs_gap:   4.05 ep_laps: 1
+2026-10-07 20:48:16,577[INFO] AssettoCorsaEnv.ac_env dt avr: 0.040 std: 0.002 min: 0.039 max: 0.060
+2026-10-07 20:48:16,584[INFO] discor.agent Avr step time: 0.040s, actions: 0.0044s, update: 0.020s
+2026-10-07 20:48:16,584[INFO] discor.agent Max step time: 0.074s, actions: 0.0082s, update: 0.059s
+2026-10-07 20:48:16,584[INFO] discor.agent std step time: 0.006s, actions: 0.0007s, update: 0.008s
+2026-10-07 20:48:16,584[INFO] discor.agent step_perf_> thres: 68 / 183
+2026-10-07 20:48:16,587[INFO] discor.agent Episode done. Took 8.68s.  Steps per episode: 183. Buffer size: 2186 fps: 21.09
+2026-10-07 20:48:16,587[INFO] AssettoCorsaEnv.ac_env Reset AC. Episode 11 total_steps: 2216
+2026-10-07 20:48:16,588[INFO] AssettoCorsaEnv.ac_client sending reset to simulation management server
+2026-10-07 20:48:31,679[INFO] AssettoCorsaEnv.ac_env Saved raw data to: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\\laps\/20261007_204831.624_states.parquet
+2026-10-07 20:48:31,683[INFO] AssettoCorsaEnv.ac_env total_steps: 2561 ep_steps: 342 ep_reward:  -36.8 LapDist: 5313.14 packages lost 0 BestLap: 0.0
+2026-10-07 20:48:31,683[INFO] AssettoCorsaEnv.ac_env LapNo_0:   0.00
+2026-10-07 20:48:31,684[INFO] AssettoCorsaEnv.ac_env ep_bestLapTime:   0.00
+2026-10-07 20:48:31,685[INFO] AssettoCorsaEnv.ac_env speed_mean:   1.73 speed_max:   6.96 max_abs_gap:   4.02 ep_laps: 1
+2026-10-07 20:48:31,686[INFO] AssettoCorsaEnv.ac_env dt avr: 0.040 std: 0.002 min: 0.039 max: 0.048
+2026-10-07 20:48:31,703[INFO] discor.agent Avr step time: 0.040s, actions: 0.0044s, update: 0.022s
+2026-10-07 20:48:31,703[INFO] discor.agent Max step time: 0.071s, actions: 0.0076s, update: 0.058s
+2026-10-07 20:48:31,704[INFO] discor.agent std step time: 0.005s, actions: 0.0006s, update: 0.007s
+2026-10-07 20:48:31,704[INFO] discor.agent step_perf_> thres: 120 / 342
+2026-10-07 20:48:31,712[INFO] discor.agent Episode done. Took 15.11s.  Steps per episode: 342. Buffer size: 2528 fps: 22.63
+2026-10-07 20:48:31,713[INFO] AssettoCorsaEnv.ac_env Reset AC. Episode 12 total_steps: 2561
+2026-10-07 20:48:31,713[INFO] AssettoCorsaEnv.ac_client sending reset to simulation management server
+2026-10-07 20:48:44,202[INFO] AssettoCorsaEnv.ac_env Saved raw data to: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\\laps\/20261007_204844.173_states.parquet
+2026-10-07 20:48:44,204[INFO] AssettoCorsaEnv.ac_env total_steps: 2841 ep_steps: 277 ep_reward:   -4.6 LapDist: 5304.25 packages lost 0 BestLap: 0.0
+2026-10-07 20:48:44,204[INFO] AssettoCorsaEnv.ac_env LapNo_0:   0.00
+2026-10-07 20:48:44,205[INFO] AssettoCorsaEnv.ac_env ep_bestLapTime:   0.00
+2026-10-07 20:48:44,205[INFO] AssettoCorsaEnv.ac_env speed_mean:   2.12 speed_max:  10.48 max_abs_gap:   4.13 ep_laps: 1
+2026-10-07 20:48:44,206[INFO] AssettoCorsaEnv.ac_env dt avr: 0.040 std: 0.002 min: 0.039 max: 0.057
+2026-10-07 20:48:44,215[INFO] discor.agent Avr step time: 0.040s, actions: 0.0045s, update: 0.022s
+2026-10-07 20:48:44,216[INFO] discor.agent Max step time: 0.058s, actions: 0.0065s, update: 0.048s
+2026-10-07 20:48:44,216[INFO] discor.agent std step time: 0.004s, actions: 0.0006s, update: 0.007s
+2026-10-07 20:48:44,216[INFO] discor.agent step_perf_> thres: 101 / 277
+2026-10-07 20:48:44,220[INFO] discor.agent Episode done. Took 12.50s.  Steps per episode: 277. Buffer size: 2805 fps: 22.16
+2026-10-07 20:48:44,221[INFO] AssettoCorsaEnv.ac_env Reset AC. Episode 13 total_steps: 2841
+2026-10-07 20:48:44,221[INFO] AssettoCorsaEnv.ac_client sending reset to simulation management server
+2026-10-07 20:48:50,125[INFO] AssettoCorsaEnv.ac_env Saved raw data to: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\\laps\/20261007_204850.105_states.parquet
+2026-10-07 20:48:50,126[INFO] AssettoCorsaEnv.ac_env total_steps: 2958 ep_steps: 114 ep_reward:  -11.3 LapDist: 5296.84 packages lost 0 BestLap: 0.0
+2026-10-07 20:48:50,127[INFO] AssettoCorsaEnv.ac_env LapNo_0:   0.00
+2026-10-07 20:48:50,127[INFO] AssettoCorsaEnv.ac_env ep_bestLapTime:   0.00
+2026-10-07 20:48:50,127[INFO] AssettoCorsaEnv.ac_env speed_mean:   5.30 speed_max:  11.03 max_abs_gap:   4.03 ep_laps: 1
+2026-10-07 20:48:50,128[INFO] AssettoCorsaEnv.ac_env dt avr: 0.040 std: 0.001 min: 0.039 max: 0.042
+2026-10-07 20:48:50,136[INFO] discor.agent Avr step time: 0.040s, actions: 0.0044s, update: 0.023s
+2026-10-07 20:48:50,136[INFO] discor.agent Max step time: 0.048s, actions: 0.0058s, update: 0.037s
+2026-10-07 20:48:50,136[INFO] discor.agent std step time: 0.004s, actions: 0.0004s, update: 0.006s
+2026-10-07 20:48:50,136[INFO] discor.agent step_perf_> thres: 41 / 114
+2026-10-07 20:48:50,139[INFO] discor.agent Episode done. Took 5.91s.  Steps per episode: 114. Buffer size: 2919 fps: 19.28
+2026-10-07 20:48:50,140[INFO] AssettoCorsaEnv.ac_env Reset AC. Episode 14 total_steps: 2958
+2026-10-07 20:48:50,140[INFO] AssettoCorsaEnv.ac_client sending reset to simulation management server
+2026-10-07 20:49:00,183[INFO] AssettoCorsaEnv.ac_env Saved raw data to: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\\laps\/20261007_204900.159_states.parquet
+2026-10-07 20:49:00,184[INFO] AssettoCorsaEnv.ac_env total_steps: 3178 ep_steps: 217 ep_reward:  -31.4 LapDist: 5280.99 packages lost 0 BestLap: 0.0
+2026-10-07 20:49:00,184[INFO] AssettoCorsaEnv.ac_env LapNo_0:   0.00
+2026-10-07 20:49:00,184[INFO] AssettoCorsaEnv.ac_env ep_bestLapTime:   0.00
+2026-10-07 20:49:00,184[INFO] AssettoCorsaEnv.ac_env speed_mean:   1.79 speed_max:   6.74 max_abs_gap:   4.13 ep_laps: 1
+2026-10-07 20:49:00,186[INFO] AssettoCorsaEnv.ac_env dt avr: 0.040 std: 0.001 min: 0.039 max: 0.042
+2026-10-07 20:49:00,191[INFO] discor.agent Avr step time: 0.040s, actions: 0.0043s, update: 0.024s
+2026-10-07 20:49:00,192[INFO] discor.agent Max step time: 0.055s, actions: 0.0071s, update: 0.045s
+2026-10-07 20:49:00,192[INFO] discor.agent std step time: 0.006s, actions: 0.0006s, update: 0.006s
+2026-10-07 20:49:00,192[INFO] discor.agent step_perf_> thres: 77 / 217
+2026-10-07 20:49:00,196[INFO] discor.agent Episode done. Took 10.05s.  Steps per episode: 217. Buffer size: 3136 fps: 21.59
+2026-10-07 20:49:00,196[INFO] AssettoCorsaEnv.ac_env Reset AC. Episode 15 total_steps: 3178
+2026-10-07 20:49:00,196[INFO] AssettoCorsaEnv.ac_client sending reset to simulation management server
+2026-10-07 20:49:11,844[INFO] AssettoCorsaEnv.ac_env Saved raw data to: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\\laps\/20261007_204911.821_states.parquet
+2026-10-07 20:49:11,845[INFO] AssettoCorsaEnv.ac_env total_steps: 3436 ep_steps: 255 ep_reward: -118.2 LapDist: 5265.37 packages lost 0 BestLap: 0.0
+2026-10-07 20:49:11,846[INFO] AssettoCorsaEnv.ac_env LapNo_0:   0.00
+2026-10-07 20:49:11,846[INFO] AssettoCorsaEnv.ac_env ep_bestLapTime:   0.00
+2026-10-07 20:49:11,846[INFO] AssettoCorsaEnv.ac_env speed_mean:   1.40 speed_max:   4.78 max_abs_gap:   4.04 ep_laps: 1
+2026-10-07 20:49:11,847[INFO] AssettoCorsaEnv.ac_env dt avr: 0.041 std: 0.005 min: 0.039 max: 0.108
+2026-10-07 20:49:11,854[INFO] discor.agent Avr step time: 0.041s, actions: 0.0045s, update: 0.023s
+2026-10-07 20:49:11,855[INFO] discor.agent Max step time: 0.211s, actions: 0.0153s, update: 0.186s
+2026-10-07 20:49:11,855[INFO] discor.agent std step time: 0.012s, actions: 0.0010s, update: 0.012s
+2026-10-07 20:49:11,855[INFO] discor.agent step_perf_> thres: 89 / 255
+2026-10-07 20:49:11,858[INFO] discor.agent Episode done. Took 11.66s.  Steps per episode: 255. Buffer size: 3391 fps: 21.87
+2026-10-07 20:49:11,859[INFO] AssettoCorsaEnv.ac_env Reset AC. Episode 16 total_steps: 3436
+2026-10-07 20:49:11,859[INFO] AssettoCorsaEnv.ac_client sending reset to simulation management server
+2026-10-07 20:49:17,926[INFO] AssettoCorsaEnv.ac_env Saved raw data to: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\\laps\/20261007_204917.907_states.parquet
+2026-10-07 20:49:17,927[INFO] AssettoCorsaEnv.ac_env total_steps: 3558 ep_steps: 119 ep_reward:  -45.1 LapDist: 5247.17 packages lost 0 BestLap: 0.0
+2026-10-07 20:49:17,928[INFO] AssettoCorsaEnv.ac_env LapNo_0:   0.00
+2026-10-07 20:49:17,928[INFO] AssettoCorsaEnv.ac_env ep_bestLapTime:   0.00
+2026-10-07 20:49:17,928[INFO] AssettoCorsaEnv.ac_env speed_mean:   2.84 speed_max:   9.73 max_abs_gap:   4.02 ep_laps: 1
+2026-10-07 20:49:17,929[INFO] AssettoCorsaEnv.ac_env dt avr: 0.040 std: 0.001 min: 0.039 max: 0.042
+2026-10-07 20:49:17,935[INFO] discor.agent Avr step time: 0.040s, actions: 0.0044s, update: 0.025s
+2026-10-07 20:49:17,936[INFO] discor.agent Max step time: 0.048s, actions: 0.0063s, update: 0.039s
+2026-10-07 20:49:17,936[INFO] discor.agent std step time: 0.003s, actions: 0.0006s, update: 0.005s
+2026-10-07 20:49:17,936[INFO] discor.agent step_perf_> thres: 41 / 119
+2026-10-07 20:49:17,940[INFO] discor.agent Episode done. Took 6.08s.  Steps per episode: 119. Buffer size: 3510 fps: 19.59
+2026-10-07 20:49:17,940[INFO] AssettoCorsaEnv.ac_env Reset AC. Episode 17 total_steps: 3558
+2026-10-07 20:49:17,940[INFO] AssettoCorsaEnv.ac_client sending reset to simulation management server
+2026-10-07 20:49:27,764[INFO] AssettoCorsaEnv.ac_env Saved raw data to: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\\laps\/20261007_204927.737_states.parquet
+2026-10-07 20:49:27,766[INFO] AssettoCorsaEnv.ac_env total_steps: 3772 ep_steps: 211 ep_reward: -213.3 LapDist: 5230.34 packages lost 0 BestLap: 0.0
+2026-10-07 20:49:27,768[INFO] AssettoCorsaEnv.ac_env LapNo_0:   0.00
+2026-10-07 20:49:27,768[INFO] AssettoCorsaEnv.ac_env ep_bestLapTime:   0.00
+2026-10-07 20:49:27,768[INFO] AssettoCorsaEnv.ac_env speed_mean:   1.83 speed_max:  10.15 max_abs_gap:   4.10 ep_laps: 1
+2026-10-07 20:49:27,769[INFO] AssettoCorsaEnv.ac_env dt avr: 0.040 std: 0.002 min: 0.039 max: 0.051
+2026-10-07 20:49:27,780[INFO] discor.agent Avr step time: 0.040s, actions: 0.0044s, update: 0.024s
+2026-10-07 20:49:27,781[INFO] discor.agent Max step time: 0.054s, actions: 0.0061s, update: 0.045s
+2026-10-07 20:49:27,781[INFO] discor.agent std step time: 0.004s, actions: 0.0006s, update: 0.006s
+2026-10-07 20:49:27,781[INFO] discor.agent step_perf_> thres: 75 / 211
+2026-10-07 20:49:27,785[INFO] discor.agent Episode done. Took 9.84s.  Steps per episode: 211. Buffer size: 3721 fps: 21.44
+2026-10-07 20:49:27,786[INFO] AssettoCorsaEnv.ac_env Reset AC. Episode 18 total_steps: 3772
+2026-10-07 20:49:27,786[INFO] AssettoCorsaEnv.ac_client sending reset to simulation management server
+2026-10-07 20:49:29,114[INFO] AssettoCorsaEnv.ac_env Saved raw data to: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\\laps\/20261007_204929.096_states.parquet
+2026-10-07 20:49:29,116[INFO] AssettoCorsaEnv.ac_env total_steps: 3776 ep_steps: 1 ep_reward:   -1.7 LapDist: 5200.82 packages lost 0 BestLap: 0.0
+2026-10-07 20:49:29,117[INFO] AssettoCorsaEnv.ac_env LapNo_0:   0.00
+2026-10-07 20:49:29,117[INFO] AssettoCorsaEnv.ac_env ep_bestLapTime:   0.00
+2026-10-07 20:49:29,117[INFO] AssettoCorsaEnv.ac_env speed_mean:   0.01 speed_max:   0.01 max_abs_gap:   4.15 ep_laps: 1
+2026-10-07 20:49:29,125[INFO] discor.agent Avr step time: 0.039s, actions: 0.0043s, update: 0.025s
+2026-10-07 20:49:29,126[INFO] discor.agent Max step time: 0.039s, actions: 0.0043s, update: 0.025s
+2026-10-07 20:49:29,126[INFO] discor.agent std step time: 0.000s, actions: 0.0000s, update: 0.000s
+2026-10-07 20:49:29,126[INFO] discor.agent step_perf_> thres: 0 / 1
+2026-10-07 20:49:29,131[INFO] discor.agent Episode done. Took 1.34s.  Steps per episode: 1. Buffer size: 3722 fps: 0.75
+2026-10-07 20:49:29,131[INFO] AssettoCorsaEnv.ac_env Reset AC. Episode 19 total_steps: 3776
+2026-10-07 20:49:29,132[INFO] AssettoCorsaEnv.ac_client sending reset to simulation management server
+2026-10-07 20:49:30,479[INFO] AssettoCorsaEnv.ac_env Saved raw data to: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\\laps\/20261007_204930.463_states.parquet
+2026-10-07 20:49:30,481[INFO] AssettoCorsaEnv.ac_env total_steps: 3780 ep_steps: 1 ep_reward:   -1.8 LapDist: 5170.75 packages lost 0 BestLap: 0.0
+2026-10-07 20:49:30,481[INFO] AssettoCorsaEnv.ac_env LapNo_0:   0.00
+2026-10-07 20:49:30,481[INFO] AssettoCorsaEnv.ac_env ep_bestLapTime:   0.00
+2026-10-07 20:49:30,482[INFO] AssettoCorsaEnv.ac_env speed_mean:   0.02 speed_max:   0.02 max_abs_gap:   4.29 ep_laps: 1
+2026-10-07 20:49:30,490[INFO] discor.agent Avr step time: 0.045s, actions: 0.0042s, update: 0.025s
+2026-10-07 20:49:30,490[INFO] discor.agent Max step time: 0.045s, actions: 0.0042s, update: 0.025s
+2026-10-07 20:49:30,490[INFO] discor.agent std step time: 0.000s, actions: 0.0000s, update: 0.000s
+2026-10-07 20:49:30,491[INFO] discor.agent step_perf_> thres: 1 / 1
+2026-10-07 20:49:30,495[INFO] discor.agent Episode done. Took 1.36s.  Steps per episode: 1. Buffer size: 3723 fps: 0.74
+2026-10-07 20:49:30,495[INFO] AssettoCorsaEnv.ac_env Reset AC. Episode 20 total_steps: 3780
+2026-10-07 20:49:30,495[INFO] AssettoCorsaEnv.ac_client sending reset to simulation management server
+2026-10-07 20:49:36,217[INFO] AssettoCorsaEnv.ac_env Saved raw data to: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\\laps\/20261007_204936.193_states.parquet
+2026-10-07 20:49:36,220[INFO] AssettoCorsaEnv.ac_env total_steps: 3893 ep_steps: 110 ep_reward: -121.8 LapDist: 5150.27 packages lost 0 BestLap: 0.0
+2026-10-07 20:49:36,221[INFO] AssettoCorsaEnv.ac_env LapNo_0:   0.00
+2026-10-07 20:49:36,221[INFO] AssettoCorsaEnv.ac_env ep_bestLapTime:   0.00
+2026-10-07 20:49:36,221[INFO] AssettoCorsaEnv.ac_env speed_mean:   3.10 speed_max:   9.67 max_abs_gap:   4.04 ep_laps: 1
+2026-10-07 20:49:36,222[INFO] AssettoCorsaEnv.ac_env dt avr: 0.040 std: 0.001 min: 0.039 max: 0.042
+2026-10-07 20:49:36,230[INFO] discor.agent Avr step time: 0.040s, actions: 0.0045s, update: 0.025s
+2026-10-07 20:49:36,230[INFO] discor.agent Max step time: 0.047s, actions: 0.0063s, update: 0.035s
+2026-10-07 20:49:36,230[INFO] discor.agent std step time: 0.003s, actions: 0.0005s, update: 0.004s
+2026-10-07 20:49:36,231[INFO] discor.agent step_perf_> thres: 38 / 110
+2026-10-07 20:49:36,235[INFO] discor.agent Episode done. Took 5.73s.  Steps per episode: 110. Buffer size: 3833 fps: 19.18
+2026-10-07 20:49:36,235[INFO] AssettoCorsaEnv.ac_env Reset AC. Episode 21 total_steps: 3893
+2026-10-07 20:49:36,236[INFO] AssettoCorsaEnv.ac_client sending reset to simulation management server
+2026-10-07 20:49:40,663[INFO] AssettoCorsaEnv.ac_env Saved raw data to: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\\laps\/20261007_204940.639_states.parquet
+2026-10-07 20:49:40,665[INFO] AssettoCorsaEnv.ac_env total_steps: 3974 ep_steps: 78 ep_reward:  -49.7 LapDist: 5127.25 packages lost 0 BestLap: 0.0
+2026-10-07 20:49:40,666[INFO] AssettoCorsaEnv.ac_env LapNo_0:   0.00
+2026-10-07 20:49:40,666[INFO] AssettoCorsaEnv.ac_env ep_bestLapTime:   0.00
+2026-10-07 20:49:40,666[INFO] AssettoCorsaEnv.ac_env speed_mean:   3.67 speed_max:   8.24 max_abs_gap:   4.21 ep_laps: 1
+2026-10-07 20:49:40,667[INFO] AssettoCorsaEnv.ac_env dt avr: 0.040 std: 0.001 min: 0.039 max: 0.042
+2026-10-07 20:49:40,680[INFO] discor.agent Avr step time: 0.040s, actions: 0.0043s, update: 0.024s
+2026-10-07 20:49:40,680[INFO] discor.agent Max step time: 0.045s, actions: 0.0050s, update: 0.035s
+2026-10-07 20:49:40,680[INFO] discor.agent std step time: 0.003s, actions: 0.0002s, update: 0.004s
+2026-10-07 20:49:40,680[INFO] discor.agent step_perf_> thres: 28 / 78
+2026-10-07 20:49:40,686[INFO] discor.agent Episode done. Took 4.44s.  Steps per episode: 78. Buffer size: 3911 fps: 17.55
+2026-10-07 20:49:40,686[INFO] AssettoCorsaEnv.ac_env Reset AC. Episode 22 total_steps: 3974
+2026-10-07 20:49:40,686[INFO] AssettoCorsaEnv.ac_client sending reset to simulation management server
+2026-10-07 20:49:45,267[INFO] AssettoCorsaEnv.ac_env Saved raw data to: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\\laps\/20261007_204945.248_states.parquet
+2026-10-07 20:49:45,269[INFO] AssettoCorsaEnv.ac_env total_steps: 4059 ep_steps: 82 ep_reward:   -7.0 LapDist: 5105.20 packages lost 0 BestLap: 0.0
+2026-10-07 20:49:45,270[INFO] AssettoCorsaEnv.ac_env LapNo_0:   0.00
+2026-10-07 20:49:45,270[INFO] AssettoCorsaEnv.ac_env ep_bestLapTime:   0.00
+2026-10-07 20:49:45,270[INFO] AssettoCorsaEnv.ac_env speed_mean:   2.58 speed_max:   9.20 max_abs_gap:   4.06 ep_laps: 1
+2026-10-07 20:49:45,271[INFO] AssettoCorsaEnv.ac_env dt avr: 0.040 std: 0.001 min: 0.039 max: 0.042
+2026-10-07 20:49:45,278[INFO] discor.agent Avr step time: 0.040s, actions: 0.0045s, update: 0.023s
+2026-10-07 20:49:45,278[INFO] discor.agent Max step time: 0.046s, actions: 0.0058s, update: 0.033s
+2026-10-07 20:49:45,278[INFO] discor.agent std step time: 0.003s, actions: 0.0004s, update: 0.004s
+2026-10-07 20:49:45,278[INFO] discor.agent step_perf_> thres: 28 / 82
+2026-10-07 20:49:45,283[INFO] discor.agent Episode done. Took 4.59s.  Steps per episode: 82. Buffer size: 3993 fps: 17.86
+2026-10-07 20:49:45,284[INFO] AssettoCorsaEnv.ac_env Reset AC. Episode 23 total_steps: 4059
+2026-10-07 20:49:45,284[INFO] AssettoCorsaEnv.ac_client sending reset to simulation management server
+2026-10-07 20:49:47,003[INFO] discor.agent checkpointing model 4000 steps
+2026-10-07 20:49:47,017[INFO] discor.agent saved models to C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\model\checkpoints\step_00004000
+2026-10-07 20:49:55,945[INFO] AssettoCorsaEnv.ac_env Saved raw data to: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\\laps\/20261007_204955.924_states.parquet
+2026-10-07 20:49:55,946[INFO] AssettoCorsaEnv.ac_env total_steps: 4289 ep_steps: 227 ep_reward:  -55.8 LapDist: 5086.00 packages lost 0 BestLap: 0.0
+2026-10-07 20:49:55,947[INFO] AssettoCorsaEnv.ac_env LapNo_0:   0.00
+2026-10-07 20:49:55,947[INFO] AssettoCorsaEnv.ac_env ep_bestLapTime:   0.00
+2026-10-07 20:49:55,947[INFO] AssettoCorsaEnv.ac_env speed_mean:   1.30 speed_max:   3.88 max_abs_gap:   4.04 ep_laps: 1
+2026-10-07 20:49:55,947[INFO] AssettoCorsaEnv.ac_env dt avr: 0.041 std: 0.004 min: 0.039 max: 0.084
+2026-10-07 20:49:55,952[INFO] discor.agent Avr step time: 0.041s, actions: 0.0044s, update: 0.024s
+2026-10-07 20:49:55,952[INFO] discor.agent Max step time: 0.199s, actions: 0.0076s, update: 0.185s
+2026-10-07 20:49:55,952[INFO] discor.agent std step time: 0.011s, actions: 0.0006s, update: 0.012s
+2026-10-07 20:49:55,953[INFO] discor.agent step_perf_> thres: 76 / 227
+2026-10-07 20:49:55,955[INFO] discor.agent Episode done. Took 10.67s.  Steps per episode: 227. Buffer size: 4220 fps: 21.28
+2026-10-07 20:49:55,956[INFO] AssettoCorsaEnv.ac_env Reset AC. Episode 24 total_steps: 4289
+2026-10-07 20:49:55,956[INFO] AssettoCorsaEnv.ac_client sending reset to simulation management server
+2026-10-07 20:50:12,186[INFO] AssettoCorsaEnv.ac_env Saved raw data to: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\\laps\/20261007_205012.149_states.parquet
+2026-10-07 20:50:12,189[INFO] AssettoCorsaEnv.ac_env total_steps: 4663 ep_steps: 371 ep_reward: -136.7 LapDist: 5073.01 packages lost 0 BestLap: 0.0
+2026-10-07 20:50:12,189[INFO] AssettoCorsaEnv.ac_env LapNo_0:   0.00
+2026-10-07 20:50:12,189[INFO] AssettoCorsaEnv.ac_env ep_bestLapTime:   0.00
+2026-10-07 20:50:12,189[INFO] AssettoCorsaEnv.ac_env speed_mean:   1.69 speed_max:   7.34 max_abs_gap:   4.04 ep_laps: 1
+2026-10-07 20:50:12,190[INFO] AssettoCorsaEnv.ac_env dt avr: 0.040 std: 0.002 min: 0.039 max: 0.060
+2026-10-07 20:50:12,197[INFO] discor.agent Avr step time: 0.040s, actions: 0.0045s, update: 0.026s
+2026-10-07 20:50:12,199[INFO] discor.agent Max step time: 0.068s, actions: 0.0077s, update: 0.055s
+2026-10-07 20:50:12,199[INFO] discor.agent std step time: 0.005s, actions: 0.0006s, update: 0.006s
+2026-10-07 20:50:12,199[INFO] discor.agent step_perf_> thres: 130 / 371
+2026-10-07 20:50:12,204[INFO] discor.agent Episode done. Took 16.24s.  Steps per episode: 371. Buffer size: 4591 fps: 22.84
+2026-10-07 20:50:12,204[INFO] AssettoCorsaEnv.ac_env Reset AC. Episode 25 total_steps: 4663
+2026-10-07 20:50:12,205[INFO] AssettoCorsaEnv.ac_client sending reset to simulation management server
+2026-10-07 20:50:26,253[INFO] AssettoCorsaEnv.ac_env Race stopped. Speed too low
+2026-10-07 20:50:26,285[INFO] AssettoCorsaEnv.ac_env Saved raw data to: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\\laps\/20261007_205026.260_states.parquet
+2026-10-07 20:50:26,287[INFO] AssettoCorsaEnv.ac_env total_steps: 4985 ep_steps: 319 ep_reward:  -52.1 LapDist: 5048.21 packages lost 0 BestLap: 0.0
+2026-10-07 20:50:26,288[INFO] AssettoCorsaEnv.ac_env LapNo_0:   0.00
+2026-10-07 20:50:26,288[INFO] AssettoCorsaEnv.ac_env ep_bestLapTime:   0.00
+2026-10-07 20:50:26,288[INFO] AssettoCorsaEnv.ac_env speed_mean:   0.64 speed_max:   5.56 max_abs_gap:   3.32 ep_laps: 1
+2026-10-07 20:50:26,289[INFO] AssettoCorsaEnv.ac_env dt avr: 0.040 std: 0.002 min: 0.039 max: 0.051
+2026-10-07 20:50:26,296[INFO] discor.agent Avr step time: 0.040s, actions: 0.0045s, update: 0.025s
+2026-10-07 20:50:26,296[INFO] discor.agent Max step time: 0.050s, actions: 0.0063s, update: 0.040s
+2026-10-07 20:50:26,296[INFO] discor.agent std step time: 0.004s, actions: 0.0006s, update: 0.005s
+2026-10-07 20:50:26,296[INFO] discor.agent step_perf_> thres: 115 / 319
+2026-10-07 20:50:26,299[INFO] discor.agent Episode done. Took 14.09s.  Steps per episode: 319. Buffer size: 4910 fps: 22.64
+2026-10-07 20:50:26,300[INFO] AssettoCorsaEnv.ac_env Reset AC. Episode 26 total_steps: 4985
+2026-10-07 20:50:26,300[INFO] AssettoCorsaEnv.ac_client sending reset to simulation management server
+2026-10-07 20:50:37,557[INFO] AssettoCorsaEnv.ac_env Saved raw data to: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\\laps\/20261007_205037.531_states.parquet
+2026-10-07 20:50:37,560[INFO] AssettoCorsaEnv.ac_env total_steps: 5235 ep_steps: 247 ep_reward:  -85.8 LapDist: 5031.23 packages lost 0 BestLap: 0.0
+2026-10-07 20:50:37,560[INFO] AssettoCorsaEnv.ac_env LapNo_0:   0.00
+2026-10-07 20:50:37,561[INFO] AssettoCorsaEnv.ac_env ep_bestLapTime:   0.00
+2026-10-07 20:50:37,561[INFO] AssettoCorsaEnv.ac_env speed_mean:   1.56 speed_max:   5.57 max_abs_gap:   4.02 ep_laps: 1
+2026-10-07 20:50:37,561[INFO] AssettoCorsaEnv.ac_env dt avr: 0.040 std: 0.002 min: 0.039 max: 0.054
+2026-10-07 20:50:37,571[INFO] discor.agent Avr step time: 0.040s, actions: 0.0044s, update: 0.027s
+2026-10-07 20:50:37,572[INFO] discor.agent Max step time: 0.053s, actions: 0.0063s, update: 0.045s
+2026-10-07 20:50:37,572[INFO] discor.agent std step time: 0.004s, actions: 0.0006s, update: 0.006s
+2026-10-07 20:50:37,572[INFO] discor.agent step_perf_> thres: 86 / 247
+2026-10-07 20:50:37,576[INFO] discor.agent Episode done. Took 11.27s.  Steps per episode: 247. Buffer size: 5157 fps: 21.92
+2026-10-07 20:50:37,576[INFO] AssettoCorsaEnv.ac_env Reset AC. Episode 27 total_steps: 5235
+2026-10-07 20:50:37,577[INFO] AssettoCorsaEnv.ac_client sending reset to simulation management server
+2026-10-07 20:50:47,991[INFO] AssettoCorsaEnv.ac_env Saved raw data to: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\\laps\/20261007_205047.974_states.parquet
+2026-10-07 20:50:47,994[INFO] AssettoCorsaEnv.ac_env total_steps: 5463 ep_steps: 225 ep_reward:  -53.4 LapDist: 5026.74 packages lost 0 BestLap: 0.0
+2026-10-07 20:50:47,994[INFO] AssettoCorsaEnv.ac_env LapNo_0:   0.00
+2026-10-07 20:50:47,994[INFO] AssettoCorsaEnv.ac_env ep_bestLapTime:   0.00
+2026-10-07 20:50:47,994[INFO] AssettoCorsaEnv.ac_env speed_mean:   3.18 speed_max:   9.94 max_abs_gap:   4.09 ep_laps: 1
+2026-10-07 20:50:47,994[INFO] AssettoCorsaEnv.ac_env dt avr: 0.040 std: 0.003 min: 0.039 max: 0.072
+2026-10-07 20:50:47,999[INFO] discor.agent Avr step time: 0.040s, actions: 0.0044s, update: 0.022s
+2026-10-07 20:50:47,999[INFO] discor.agent Max step time: 0.163s, actions: 0.0128s, update: 0.141s
+2026-10-07 20:50:48,000[INFO] discor.agent std step time: 0.010s, actions: 0.0009s, update: 0.011s
+2026-10-07 20:50:48,000[INFO] discor.agent step_perf_> thres: 78 / 225
+2026-10-07 20:50:48,003[INFO] discor.agent Episode done. Took 10.42s.  Steps per episode: 225. Buffer size: 5382 fps: 21.59
+2026-10-07 20:50:48,003[INFO] AssettoCorsaEnv.ac_env Reset AC. Episode 28 total_steps: 5463
+2026-10-07 20:50:48,003[INFO] AssettoCorsaEnv.ac_client sending reset to simulation management server
+2026-10-07 20:51:01,472[INFO] AssettoCorsaEnv.ac_env Race stopped. Speed too low
+2026-10-07 20:51:01,499[INFO] AssettoCorsaEnv.ac_env Saved raw data to: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\\laps\/20261007_205101.480_states.parquet
+2026-10-07 20:51:01,500[INFO] AssettoCorsaEnv.ac_env total_steps: 5769 ep_steps: 303 ep_reward:  -63.0 LapDist: 5002.57 packages lost 0 BestLap: 0.0
+2026-10-07 20:51:01,501[INFO] AssettoCorsaEnv.ac_env LapNo_0:   0.00
+2026-10-07 20:51:01,501[INFO] AssettoCorsaEnv.ac_env ep_bestLapTime:   0.00
+2026-10-07 20:51:01,501[INFO] AssettoCorsaEnv.ac_env speed_mean:   0.53 speed_max:   5.67 max_abs_gap:   3.26 ep_laps: 1
+2026-10-07 20:51:01,501[INFO] AssettoCorsaEnv.ac_env dt avr: 0.040 std: 0.002 min: 0.039 max: 0.066
+2026-10-07 20:51:01,507[INFO] discor.agent Avr step time: 0.040s, actions: 0.0046s, update: 0.020s
+2026-10-07 20:51:01,507[INFO] discor.agent Max step time: 0.114s, actions: 0.0099s, update: 0.096s
+2026-10-07 20:51:01,507[INFO] discor.agent std step time: 0.007s, actions: 0.0007s, update: 0.008s
+2026-10-07 20:51:01,507[INFO] discor.agent step_perf_> thres: 103 / 303
+2026-10-07 20:51:01,511[INFO] discor.agent Episode done. Took 13.50s.  Steps per episode: 303. Buffer size: 5685 fps: 22.44
+2026-10-07 20:51:01,511[INFO] AssettoCorsaEnv.ac_env Reset AC. Episode 29 total_steps: 5769
+2026-10-07 20:51:01,511[INFO] AssettoCorsaEnv.ac_client sending reset to simulation management server
+2026-10-07 20:51:15,460[INFO] discor.agent checkpointing model 6000 steps
+2026-10-07 20:51:15,474[INFO] discor.agent saved models to C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\model\checkpoints\step_00006000
+2026-10-07 20:51:16,180[INFO] AssettoCorsaEnv.ac_env Race stopped. Speed too low
+2026-10-07 20:51:16,208[INFO] AssettoCorsaEnv.ac_env Saved raw data to: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\\laps\/20261007_205116.187_states.parquet
+2026-10-07 20:51:16,209[INFO] AssettoCorsaEnv.ac_env total_steps: 6105 ep_steps: 333 ep_reward:  -46.8 LapDist: 4978.54 packages lost 0 BestLap: 0.0
+2026-10-07 20:51:16,210[INFO] AssettoCorsaEnv.ac_env LapNo_0:   0.00
+2026-10-07 20:51:16,210[INFO] AssettoCorsaEnv.ac_env ep_bestLapTime:   0.00
+2026-10-07 20:51:16,210[INFO] AssettoCorsaEnv.ac_env speed_mean:   0.52 speed_max:   3.93 max_abs_gap:   3.20 ep_laps: 1
+2026-10-07 20:51:16,210[INFO] AssettoCorsaEnv.ac_env dt avr: 0.040 std: 0.001 min: 0.039 max: 0.048
+2026-10-07 20:51:16,216[INFO] discor.agent Avr step time: 0.040s, actions: 0.0045s, update: 0.019s
+2026-10-07 20:51:16,216[INFO] discor.agent Max step time: 0.075s, actions: 0.0079s, update: 0.061s
+2026-10-07 20:51:16,216[INFO] discor.agent std step time: 0.005s, actions: 0.0006s, update: 0.006s
+2026-10-07 20:51:16,216[INFO] discor.agent step_perf_> thres: 115 / 333
+2026-10-07 20:51:16,219[INFO] discor.agent Episode done. Took 14.70s.  Steps per episode: 333. Buffer size: 6018 fps: 22.65
+2026-10-07 20:51:16,220[INFO] AssettoCorsaEnv.ac_env Reset AC. Episode 30 total_steps: 6105
+2026-10-07 20:51:16,220[INFO] AssettoCorsaEnv.ac_client sending reset to simulation management server
+2026-10-07 20:51:33,120[INFO] AssettoCorsaEnv.ac_env Race stopped. Speed too low
+2026-10-07 20:51:33,146[INFO] AssettoCorsaEnv.ac_env Saved raw data to: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\\laps\/20261007_205133.128_states.parquet
+2026-10-07 20:51:33,149[INFO] AssettoCorsaEnv.ac_env total_steps: 6498 ep_steps: 390 ep_reward:  -99.9 LapDist: 4954.72 packages lost 0 BestLap: 0.0
+2026-10-07 20:51:33,149[INFO] AssettoCorsaEnv.ac_env LapNo_0:   0.00
+2026-10-07 20:51:33,149[INFO] AssettoCorsaEnv.ac_env ep_bestLapTime:   0.00
+2026-10-07 20:51:33,149[INFO] AssettoCorsaEnv.ac_env speed_mean:   0.45 speed_max:   2.52 max_abs_gap:   3.06 ep_laps: 1
+2026-10-07 20:51:33,149[INFO] AssettoCorsaEnv.ac_env dt avr: 0.040 std: 0.001 min: 0.039 max: 0.042
+2026-10-07 20:51:33,154[INFO] discor.agent Avr step time: 0.040s, actions: 0.0045s, update: 0.019s
+2026-10-07 20:51:33,154[INFO] discor.agent Max step time: 0.044s, actions: 0.0058s, update: 0.031s
+2026-10-07 20:51:33,155[INFO] discor.agent std step time: 0.002s, actions: 0.0004s, update: 0.004s
+2026-10-07 20:51:33,155[INFO] discor.agent step_perf_> thres: 130 / 390
+2026-10-07 20:51:33,156[INFO] discor.agent Episode done. Took 16.93s.  Steps per episode: 390. Buffer size: 6408 fps: 23.03
+2026-10-07 20:51:33,156[INFO] AssettoCorsaEnv.ac_env Reset AC. Episode 31 total_steps: 6498
+2026-10-07 20:51:33,156[INFO] AssettoCorsaEnv.ac_client sending reset to simulation management server
+2026-10-07 20:51:47,391[INFO] AssettoCorsaEnv.ac_env Race stopped. Speed too low
+2026-10-07 20:51:47,414[INFO] AssettoCorsaEnv.ac_env Saved raw data to: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\\laps\/20261007_205147.397_states.parquet
+2026-10-07 20:51:47,415[INFO] AssettoCorsaEnv.ac_env total_steps: 6824 ep_steps: 323 ep_reward:  -35.0 LapDist: 4931.25 packages lost 0 BestLap: 0.0
+2026-10-07 20:51:47,415[INFO] AssettoCorsaEnv.ac_env LapNo_0:   0.00
+2026-10-07 20:51:47,416[INFO] AssettoCorsaEnv.ac_env ep_bestLapTime:   0.00
+2026-10-07 20:51:47,416[INFO] AssettoCorsaEnv.ac_env speed_mean:   0.57 speed_max:   4.42 max_abs_gap:   2.89 ep_laps: 1
+2026-10-07 20:51:47,416[INFO] AssettoCorsaEnv.ac_env dt avr: 0.040 std: 0.001 min: 0.039 max: 0.048
+2026-10-07 20:51:47,421[INFO] discor.agent Avr step time: 0.040s, actions: 0.0044s, update: 0.017s
+2026-10-07 20:51:47,421[INFO] discor.agent Max step time: 0.045s, actions: 0.0053s, update: 0.033s
+2026-10-07 20:51:47,421[INFO] discor.agent std step time: 0.002s, actions: 0.0003s, update: 0.005s
+2026-10-07 20:51:47,421[INFO] discor.agent step_perf_> thres: 110 / 323
+2026-10-07 20:51:47,423[INFO] discor.agent Episode done. Took 14.26s.  Steps per episode: 323. Buffer size: 6731 fps: 22.65
+2026-10-07 20:51:47,424[INFO] AssettoCorsaEnv.ac_env Reset AC. Episode 32 total_steps: 6824
+2026-10-07 20:51:47,424[INFO] AssettoCorsaEnv.ac_client sending reset to simulation management server
+2026-10-07 20:52:00,938[INFO] AssettoCorsaEnv.ac_env Race stopped. Speed too low
+2026-10-07 20:52:00,960[INFO] AssettoCorsaEnv.ac_env Saved raw data to: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\\laps\/20261007_205200.944_states.parquet
+2026-10-07 20:52:00,962[INFO] AssettoCorsaEnv.ac_env total_steps: 7132 ep_steps: 305 ep_reward:  -37.9 LapDist: 4906.02 packages lost 0 BestLap: 0.0
+2026-10-07 20:52:00,962[INFO] AssettoCorsaEnv.ac_env LapNo_0:   0.00
+2026-10-07 20:52:00,962[INFO] AssettoCorsaEnv.ac_env ep_bestLapTime:   0.00
+2026-10-07 20:52:00,962[INFO] AssettoCorsaEnv.ac_env speed_mean:   0.45 speed_max:   5.19 max_abs_gap:   2.70 ep_laps: 1
+2026-10-07 20:52:00,963[INFO] AssettoCorsaEnv.ac_env dt avr: 0.040 std: 0.001 min: 0.039 max: 0.042
+2026-10-07 20:52:00,967[INFO] discor.agent Avr step time: 0.040s, actions: 0.0044s, update: 0.017s
+2026-10-07 20:52:00,967[INFO] discor.agent Max step time: 0.046s, actions: 0.0053s, update: 0.037s
+2026-10-07 20:52:00,967[INFO] discor.agent std step time: 0.002s, actions: 0.0003s, update: 0.004s
+2026-10-07 20:52:00,967[INFO] discor.agent step_perf_> thres: 105 / 305
+2026-10-07 20:52:00,971[INFO] discor.agent Episode done. Took 13.54s.  Steps per episode: 305. Buffer size: 7036 fps: 22.52
+2026-10-07 20:52:00,971[INFO] AssettoCorsaEnv.ac_env Reset AC. Episode 33 total_steps: 7132
+2026-10-07 20:52:00,971[INFO] AssettoCorsaEnv.ac_client sending reset to simulation management server
+2026-10-07 20:52:17,772[INFO] AssettoCorsaEnv.ac_env Race stopped. Speed too low
+2026-10-07 20:52:17,798[INFO] AssettoCorsaEnv.ac_env Saved raw data to: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\\laps\/20261007_205217.779_states.parquet
+2026-10-07 20:52:17,800[INFO] AssettoCorsaEnv.ac_env total_steps: 7517 ep_steps: 382 ep_reward:  -23.7 LapDist: 4882.82 packages lost 0 BestLap: 0.0
+2026-10-07 20:52:17,800[INFO] AssettoCorsaEnv.ac_env LapNo_0:   0.00
+2026-10-07 20:52:17,800[INFO] AssettoCorsaEnv.ac_env ep_bestLapTime:   0.00
+2026-10-07 20:52:17,800[INFO] AssettoCorsaEnv.ac_env speed_mean:   0.50 speed_max:   4.62 max_abs_gap:   2.56 ep_laps: 1
+2026-10-07 20:52:17,800[INFO] AssettoCorsaEnv.ac_env dt avr: 0.041 std: 0.007 min: 0.039 max: 0.162
+2026-10-07 20:52:17,805[INFO] discor.agent Avr step time: 0.041s, actions: 0.0044s, update: 0.019s
+2026-10-07 20:52:17,805[INFO] discor.agent Max step time: 0.241s, actions: 0.0258s, update: 0.208s
+2026-10-07 20:52:17,805[INFO] discor.agent std step time: 0.012s, actions: 0.0012s, update: 0.012s
+2026-10-07 20:52:17,806[INFO] discor.agent step_perf_> thres: 131 / 382
+2026-10-07 20:52:17,808[INFO] discor.agent Episode done. Took 16.83s.  Steps per episode: 382. Buffer size: 7418 fps: 22.69
+2026-10-07 20:52:17,809[INFO] AssettoCorsaEnv.ac_env Reset AC. Episode 34 total_steps: 7517
+2026-10-07 20:52:17,809[INFO] AssettoCorsaEnv.ac_client sending reset to simulation management server
+2026-10-07 20:52:33,793[INFO] AssettoCorsaEnv.ac_env Race stopped. Speed too low
+2026-10-07 20:52:33,837[INFO] AssettoCorsaEnv.ac_env Saved raw data to: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\\laps\/20261007_205233.801_states.parquet
+2026-10-07 20:52:33,840[INFO] AssettoCorsaEnv.ac_env total_steps: 7886 ep_steps: 366 ep_reward:  -37.9 LapDist: 4858.55 packages lost 0 BestLap: 0.0
+2026-10-07 20:52:33,841[INFO] AssettoCorsaEnv.ac_env LapNo_0:   0.00
+2026-10-07 20:52:33,841[INFO] AssettoCorsaEnv.ac_env ep_bestLapTime:   0.00
+2026-10-07 20:52:33,841[INFO] AssettoCorsaEnv.ac_env speed_mean:   0.45 speed_max:   3.23 max_abs_gap:   2.55 ep_laps: 1
+2026-10-07 20:52:33,843[INFO] AssettoCorsaEnv.ac_env dt avr: 0.040 std: 0.002 min: 0.039 max: 0.051
+2026-10-07 20:52:33,852[INFO] discor.agent Avr step time: 0.040s, actions: 0.0044s, update: 0.019s
+2026-10-07 20:52:33,852[INFO] discor.agent Max step time: 0.088s, actions: 0.0078s, update: 0.074s
+2026-10-07 20:52:33,853[INFO] discor.agent std step time: 0.006s, actions: 0.0005s, update: 0.007s
+2026-10-07 20:52:33,853[INFO] discor.agent step_perf_> thres: 125 / 366
+2026-10-07 20:52:33,858[INFO] discor.agent Episode done. Took 16.04s.  Steps per episode: 366. Buffer size: 7784 fps: 22.81
+2026-10-07 20:52:33,859[INFO] AssettoCorsaEnv.ac_env Reset AC. Episode 35 total_steps: 7886
+2026-10-07 20:52:33,859[INFO] AssettoCorsaEnv.ac_client sending reset to simulation management server
+2026-10-07 20:52:43,801[INFO] discor.agent checkpointing model 8000 steps
+2026-10-07 20:52:43,810[INFO] discor.agent saved models to C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\model\checkpoints\step_00008000
+2026-10-07 20:52:49,419[INFO] AssettoCorsaEnv.ac_env Race stopped. Speed too low
+2026-10-07 20:52:49,448[INFO] AssettoCorsaEnv.ac_env Saved raw data to: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\\laps\/20261007_205249.426_states.parquet
+2026-10-07 20:52:49,450[INFO] AssettoCorsaEnv.ac_env total_steps: 8245 ep_steps: 356 ep_reward:  -52.7 LapDist: 4833.22 packages lost 0 BestLap: 0.0
+2026-10-07 20:52:49,450[INFO] AssettoCorsaEnv.ac_env LapNo_0:   0.00
+2026-10-07 20:52:49,450[INFO] AssettoCorsaEnv.ac_env ep_bestLapTime:   0.00
+2026-10-07 20:52:49,450[INFO] AssettoCorsaEnv.ac_env speed_mean:   0.39 speed_max:   4.21 max_abs_gap:   2.52 ep_laps: 1
+2026-10-07 20:52:49,450[INFO] AssettoCorsaEnv.ac_env dt avr: 0.040 std: 0.001 min: 0.039 max: 0.042
+2026-10-07 20:52:49,455[INFO] discor.agent Avr step time: 0.040s, actions: 0.0044s, update: 0.019s
+2026-10-07 20:52:49,455[INFO] discor.agent Max step time: 0.053s, actions: 0.0057s, update: 0.043s
+2026-10-07 20:52:49,455[INFO] discor.agent std step time: 0.004s, actions: 0.0004s, update: 0.005s
+2026-10-07 20:52:49,455[INFO] discor.agent step_perf_> thres: 124 / 356
+2026-10-07 20:52:49,458[INFO] discor.agent Episode done. Took 15.60s.  Steps per episode: 356. Buffer size: 8140 fps: 22.83
+2026-10-07 20:52:49,458[INFO] AssettoCorsaEnv.ac_env Reset AC. Episode 36 total_steps: 8245
+2026-10-07 20:52:49,459[INFO] AssettoCorsaEnv.ac_client sending reset to simulation management server
+2026-10-07 20:53:04,156[INFO] AssettoCorsaEnv.ac_env Race stopped. Speed too low
+2026-10-07 20:53:04,181[INFO] AssettoCorsaEnv.ac_env Saved raw data to: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\\laps\/20261007_205304.162_states.parquet
+2026-10-07 20:53:04,182[INFO] AssettoCorsaEnv.ac_env total_steps: 8583 ep_steps: 335 ep_reward:  -25.5 LapDist: 4808.56 packages lost 0 BestLap: 0.0
+2026-10-07 20:53:04,183[INFO] AssettoCorsaEnv.ac_env LapNo_0:   0.00
+2026-10-07 20:53:04,183[INFO] AssettoCorsaEnv.ac_env ep_bestLapTime:   0.00
+2026-10-07 20:53:04,183[INFO] AssettoCorsaEnv.ac_env speed_mean:   0.46 speed_max:   4.67 max_abs_gap:   2.51 ep_laps: 1
+2026-10-07 20:53:04,183[INFO] AssettoCorsaEnv.ac_env dt avr: 0.040 std: 0.001 min: 0.039 max: 0.042
+2026-10-07 20:53:04,189[INFO] discor.agent Avr step time: 0.040s, actions: 0.0043s, update: 0.019s
+2026-10-07 20:53:04,189[INFO] discor.agent Max step time: 0.186s, actions: 0.0060s, update: 0.043s
+2026-10-07 20:53:04,189[INFO] discor.agent std step time: 0.009s, actions: 0.0004s, update: 0.005s
+2026-10-07 20:53:04,189[INFO] discor.agent step_perf_> thres: 109 / 335
+2026-10-07 20:53:04,192[INFO] discor.agent Episode done. Took 14.73s.  Steps per episode: 335. Buffer size: 8475 fps: 22.74
+2026-10-07 20:53:04,193[INFO] AssettoCorsaEnv.ac_env Reset AC. Episode 37 total_steps: 8583
+2026-10-07 20:53:04,193[INFO] AssettoCorsaEnv.ac_client sending reset to simulation management server
+2026-10-07 20:53:29,044[INFO] AssettoCorsaEnv.ac_env Race stopped. Speed too low
+2026-10-07 20:53:29,094[INFO] AssettoCorsaEnv.ac_env Saved raw data to: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\\laps\/20261007_205329.057_states.parquet
+2026-10-07 20:53:29,097[INFO] AssettoCorsaEnv.ac_env total_steps: 9175 ep_steps: 589 ep_reward: -231.3 LapDist: 4791.61 packages lost 0 BestLap: 0.0
+2026-10-07 20:53:29,098[INFO] AssettoCorsaEnv.ac_env LapNo_0:   0.00
+2026-10-07 20:53:29,098[INFO] AssettoCorsaEnv.ac_env ep_bestLapTime:   0.00
+2026-10-07 20:53:29,098[INFO] AssettoCorsaEnv.ac_env speed_mean:   0.61 speed_max:   4.68 max_abs_gap:   2.79 ep_laps: 1
+2026-10-07 20:53:29,099[INFO] AssettoCorsaEnv.ac_env dt avr: 0.040 std: 0.001 min: 0.039 max: 0.042
+2026-10-07 20:53:29,106[INFO] discor.agent Avr step time: 0.040s, actions: 0.0044s, update: 0.018s
+2026-10-07 20:53:29,106[INFO] discor.agent Max step time: 0.060s, actions: 0.0070s, update: 0.049s
+2026-10-07 20:53:29,106[INFO] discor.agent std step time: 0.004s, actions: 0.0003s, update: 0.005s
+2026-10-07 20:53:29,106[INFO] discor.agent step_perf_> thres: 198 / 589
+2026-10-07 20:53:29,110[INFO] discor.agent Episode done. Took 24.91s.  Steps per episode: 589. Buffer size: 9064 fps: 23.64
+2026-10-07 20:53:29,111[INFO] AssettoCorsaEnv.ac_env Reset AC. Episode 38 total_steps: 9175
+2026-10-07 20:53:29,111[INFO] AssettoCorsaEnv.ac_client sending reset to simulation management server
+2026-10-07 20:53:34,557[INFO] AssettoCorsaEnv.ac_env Saved raw data to: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\\laps\/20261007_205334.538_states.parquet
+2026-10-07 20:53:34,559[INFO] AssettoCorsaEnv.ac_env total_steps: 9282 ep_steps: 104 ep_reward:  -41.1 LapDist: 4777.40 packages lost 0 BestLap: 0.0
+2026-10-07 20:53:34,559[INFO] AssettoCorsaEnv.ac_env LapNo_0:   0.00
+2026-10-07 20:53:34,559[INFO] AssettoCorsaEnv.ac_env ep_bestLapTime:   0.00
+2026-10-07 20:53:34,559[INFO] AssettoCorsaEnv.ac_env speed_mean:   4.12 speed_max:   7.04 max_abs_gap:   4.01 ep_laps: 1
+2026-10-07 20:53:34,560[INFO] AssettoCorsaEnv.ac_env dt avr: 0.040 std: 0.001 min: 0.039 max: 0.042
+2026-10-07 20:53:34,567[INFO] discor.agent Avr step time: 0.040s, actions: 0.0045s, update: 0.018s
+2026-10-07 20:53:34,568[INFO] discor.agent Max step time: 0.049s, actions: 0.0052s, update: 0.029s
+2026-10-07 20:53:34,568[INFO] discor.agent std step time: 0.004s, actions: 0.0003s, update: 0.004s
+2026-10-07 20:53:34,568[INFO] discor.agent step_perf_> thres: 37 / 104
+2026-10-07 20:53:34,572[INFO] discor.agent Episode done. Took 5.46s.  Steps per episode: 104. Buffer size: 9168 fps: 19.06
+2026-10-07 20:53:34,573[INFO] AssettoCorsaEnv.ac_env Reset AC. Episode 39 total_steps: 9282
+2026-10-07 20:53:34,573[INFO] AssettoCorsaEnv.ac_client sending reset to simulation management server
+2026-10-07 20:53:49,447[INFO] AssettoCorsaEnv.ac_env Race stopped. Speed too low
+2026-10-07 20:53:49,480[INFO] AssettoCorsaEnv.ac_env Saved raw data to: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\\laps\/20261007_205349.455_states.parquet
+2026-10-07 20:53:49,482[INFO] AssettoCorsaEnv.ac_env total_steps: 9623 ep_steps: 338 ep_reward:  -21.6 LapDist: 4752.72 packages lost 0 BestLap: 0.0
+2026-10-07 20:53:49,482[INFO] AssettoCorsaEnv.ac_env LapNo_0:   0.00
+2026-10-07 20:53:49,482[INFO] AssettoCorsaEnv.ac_env ep_bestLapTime:   0.00
+2026-10-07 20:53:49,483[INFO] AssettoCorsaEnv.ac_env speed_mean:   0.42 speed_max:   4.62 max_abs_gap:   2.45 ep_laps: 1
+2026-10-07 20:53:49,483[INFO] AssettoCorsaEnv.ac_env dt avr: 0.040 std: 0.002 min: 0.039 max: 0.048
+2026-10-07 20:53:49,489[INFO] discor.agent Avr step time: 0.040s, actions: 0.0044s, update: 0.019s
+2026-10-07 20:53:49,489[INFO] discor.agent Max step time: 0.060s, actions: 0.0053s, update: 0.050s
+2026-10-07 20:53:49,490[INFO] discor.agent std step time: 0.005s, actions: 0.0004s, update: 0.005s
+2026-10-07 20:53:49,490[INFO] discor.agent step_perf_> thres: 119 / 338
+2026-10-07 20:53:49,494[INFO] discor.agent Episode done. Took 14.92s.  Steps per episode: 338. Buffer size: 9506 fps: 22.66
+2026-10-07 20:53:49,494[INFO] AssettoCorsaEnv.ac_env Reset AC. Episode 40 total_steps: 9623
+2026-10-07 20:53:49,496[INFO] AssettoCorsaEnv.ac_client sending reset to simulation management server
+2026-10-07 20:54:03,235[INFO] AssettoCorsaEnv.ac_env Race stopped. Speed too low
+2026-10-07 20:54:03,272[INFO] AssettoCorsaEnv.ac_env Saved raw data to: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\\laps\/20261007_205403.244_states.parquet
+2026-10-07 20:54:03,274[INFO] AssettoCorsaEnv.ac_env total_steps: 9937 ep_steps: 311 ep_reward:  -18.0 LapDist: 4728.60 packages lost 0 BestLap: 0.0
+2026-10-07 20:54:03,274[INFO] AssettoCorsaEnv.ac_env LapNo_0:   0.00
+2026-10-07 20:54:03,274[INFO] AssettoCorsaEnv.ac_env ep_bestLapTime:   0.00
+2026-10-07 20:54:03,275[INFO] AssettoCorsaEnv.ac_env speed_mean:   0.54 speed_max:   5.89 max_abs_gap:   2.41 ep_laps: 1
+2026-10-07 20:54:03,275[INFO] AssettoCorsaEnv.ac_env dt avr: 0.040 std: 0.001 min: 0.039 max: 0.042
+2026-10-07 20:54:03,284[INFO] discor.agent Avr step time: 0.040s, actions: 0.0045s, update: 0.020s
+2026-10-07 20:54:03,284[INFO] discor.agent Max step time: 0.050s, actions: 0.0054s, update: 0.036s
+2026-10-07 20:54:03,284[INFO] discor.agent std step time: 0.004s, actions: 0.0004s, update: 0.005s
+2026-10-07 20:54:03,284[INFO] discor.agent step_perf_> thres: 106 / 311
+2026-10-07 20:54:03,289[INFO] discor.agent Episode done. Took 13.79s.  Steps per episode: 311. Buffer size: 9817 fps: 22.55
+2026-10-07 20:54:03,290[INFO] AssettoCorsaEnv.ac_env Reset AC. Episode 41 total_steps: 9937
+2026-10-07 20:54:03,290[INFO] AssettoCorsaEnv.ac_client sending reset to simulation management server
+2026-10-07 20:54:11,986[INFO] discor.agent checkpointing model 10000 steps
+2026-10-07 20:54:11,995[INFO] discor.agent saved models to C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\model\checkpoints\step_00010000
+2026-10-07 20:54:12,014[INFO] AssettoCorsaEnv.ac_env Saved raw data to: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\\laps\/20261007_205411.999_states.parquet
+2026-10-07 20:54:12,015[INFO] AssettoCorsaEnv.ac_env total_steps: 10123 ep_steps: 183 ep_reward:  -18.0 LapDist: 4703.40 packages lost 0 BestLap: 0.0
+2026-10-07 20:54:12,015[INFO] AssettoCorsaEnv.ac_env LapNo_0:   0.00
+2026-10-07 20:54:12,015[INFO] AssettoCorsaEnv.ac_env ep_bestLapTime:   0.00
+2026-10-07 20:54:12,016[INFO] AssettoCorsaEnv.ac_env speed_mean:   0.76 speed_max:   5.35 max_abs_gap:   2.39 ep_laps: 1
+2026-10-07 20:54:12,016[INFO] AssettoCorsaEnv.ac_env dt avr: 0.040 std: 0.001 min: 0.039 max: 0.042
+2026-10-07 20:54:12,020[INFO] discor.agent Avr step time: 0.040s, actions: 0.0045s, update: 0.018s
+2026-10-07 20:54:12,021[INFO] discor.agent Max step time: 0.046s, actions: 0.0053s, update: 0.031s
+2026-10-07 20:54:12,021[INFO] discor.agent std step time: 0.003s, actions: 0.0003s, update: 0.005s
+2026-10-07 20:54:12,021[INFO] discor.agent step_perf_> thres: 62 / 183
+2026-10-07 20:54:12,024[INFO] discor.agent Episode done. Took 8.73s.  Steps per episode: 183. Buffer size: 10000 fps: 20.96
+2026-10-07 20:54:12,701[INFO] discor.agent saved replay buffer to C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\model\final
+2026-10-07 20:54:12,701[INFO] discor.agent saved models to C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\model\final
+2026-10-07 20:54:12,702[INFO] __main__ Saved C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261007_204634_756768_sac\model\final

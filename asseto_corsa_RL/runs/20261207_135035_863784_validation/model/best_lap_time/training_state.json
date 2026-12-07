@@ -1,0 +1,16 @@
+{
+  "steps": 256,
+  "episodes": 1,
+  "start_steps": 0,
+  "best_progress_m": 307.515909555857,
+  "track": "monza",
+  "car": "bmw_z4_gt3",
+  "state_dim": 125,
+  "action_dim": 3,
+  "best_reward": null,
+  "warm_start_min_replay": 32,
+  "warm_start_source": "C:\\Users\\maddo\\assetto_corsa_gym\\asseto_corsa_RL\\runs\\20261206_235115_919263_sac\\model\\final",
+  "critic_warmup_until": 16,
+  "warm_start_entropy_restored": true,
+  "reference_kind": "racing_line"
+}

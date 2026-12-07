@@ -61,6 +61,5 @@ docs/_build/
 MUJOCO_LOG.TXT
 
 # custom
-output
 outputs
 assetto_corsa_gym.code-workspace

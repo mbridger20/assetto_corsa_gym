@@ -1,0 +1,13 @@
+{
+  "progress_m": 5786.597096180157,
+  "lap_completed": 1,
+  "lat_rms": 0.25309599696110013,
+  "lat_max": 2.744945188030738,
+  "lap_lat_rms": 0.25309599696110013,
+  "lap_lat_max": 2.744945188030738,
+  "oot_events": 0,
+  "speed_mean": 16.01643411805085,
+  "success": 1,
+  "termination_reason": "lap_completed",
+  "wall_time_s": 361.4530725479126
+}

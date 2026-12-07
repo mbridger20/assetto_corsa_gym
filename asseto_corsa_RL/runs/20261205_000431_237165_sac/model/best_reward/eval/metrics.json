@@ -1,0 +1,14 @@
+{
+  "progress_m": 5756.003194343621,
+  "lap_completed": 1,
+  "lat_rms": 0.5911077712400742,
+  "lat_max": 2.0339659094299636,
+  "lap_lat_rms": 0.5911077712400742,
+  "lap_lat_max": 2.0339659094299636,
+  "oot_events": 0,
+  "speed_mean": 48.78065920338005,
+  "success": 1,
+  "termination_reason": "lap_completed",
+  "wall_time_s": 119.81214785575867,
+  "reference_kind": "racing_line"
+}

@@ -1,0 +1,8 @@
+monza:
+  track_name: monza
+  track_configuration: null
+  track_file: monza.csv
+  track_grid_file: monza_0.1m.pkl
+  ref_lap_file: monza-racing_line.csv
+  TrackLength: 5758.66064453125
+  upstream_ref_lap_file: monza-racing_line.csv

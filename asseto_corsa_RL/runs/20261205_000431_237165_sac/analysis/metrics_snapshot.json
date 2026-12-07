@@ -1,0 +1,97 @@
+{
+  "snapshot_time_local": "2026-12-05T09:45:11",
+  "run": "20261205_000431_237165_sac",
+  "reference_kind": "racing_line",
+  "total_steps": 1467257,
+  "episodes_in_this_run": 517,
+  "total_completed_laps": 172,
+  "first_50": {
+    "episodes": 50,
+    "mean_reward": 3158.529784023487,
+    "median_reward": 3207.8141431637023,
+    "mean_progress_m": 3283.9516844363134,
+    "median_progress_m": 3414.6621936017846,
+    "max_progress_m": 5756.399531244751,
+    "weighted_lat_rms_m": 0.7969478336405994,
+    "mean_episode_speed_kmh": 132.60306409249847,
+    "instant_failures": 0,
+    "completed_laps": 19
+  },
+  "latest_50": {
+    "episodes": 50,
+    "mean_reward": 3589.4955572893286,
+    "median_reward": 4304.461432252423,
+    "mean_progress_m": 3706.7415826906017,
+    "median_progress_m": 4450.65142057716,
+    "max_progress_m": 5756.23182667095,
+    "weighted_lat_rms_m": 0.7275375601524623,
+    "mean_episode_speed_kmh": 151.2406324120555,
+    "instant_failures": 0,
+    "completed_laps": 23
+  },
+  "previous_50": {
+    "episodes": 50,
+    "mean_reward": 3044.591038600219,
+    "median_reward": 2913.4371874290673,
+    "mean_progress_m": 3157.9789900539777,
+    "median_progress_m": 3075.083418694156,
+    "max_progress_m": 5756.602603458225,
+    "weighted_lat_rms_m": 0.7774327759577814,
+    "mean_episode_speed_kmh": 145.45104333945434,
+    "instant_failures": 0,
+    "completed_laps": 18
+  },
+  "trajectory_checks": {
+    "best": {
+      "episode": 822,
+      "progress_m": 5756.650006047164,
+      "lap_fraction": 1.0003151179182805,
+      "lat_rms_m": 0.702125596147777,
+      "start_reference_s_m": 778.7829130771481,
+      "start_lateral_m": 0.005857228504804967,
+      "end_lateral_m": 0.009631357073641919,
+      "within_1m_percent": 86.93532661683457
+    },
+    "latest": {
+      "episode": 1159,
+      "progress_m": 2735.886620229182,
+      "lap_fraction": 0.47540648541265124,
+      "lat_rms_m": 0.7743364791470236,
+      "start_reference_s_m": 5154.4456609538765,
+      "start_lateral_m": -0.04152125323353151,
+      "end_lateral_m": -4.129116095117182,
+      "within_1m_percent": 85.6271186440678
+    }
+  },
+  "recent_instant_failure_starts": [],
+  "recovery_checkpoints": [
+    {
+      "steps": 1438379,
+      "episodes": 1147,
+      "start_steps": 0,
+      "best_progress_m": 5756.650006047164,
+      "track": "monza",
+      "car": "bmw_z4_gt3",
+      "state_dim": 125,
+      "action_dim": 3,
+      "best_reward": 5654.836326175015,
+      "warm_start_min_replay": 2000,
+      "warm_start_source": "C:\\Users\\maddo\\assetto_corsa_gym\\asseto_corsa_RL\\runs\\20261007_213914_660844_sac\\model\\final",
+      "reference_kind": "racing_line"
+    },
+    {
+      "steps": 1459792,
+      "episodes": 1156,
+      "start_steps": 0,
+      "best_progress_m": 5756.650006047164,
+      "track": "monza",
+      "car": "bmw_z4_gt3",
+      "state_dim": 125,
+      "action_dim": 3,
+      "best_reward": 5654.836326175015,
+      "warm_start_min_replay": 2000,
+      "warm_start_source": "C:\\Users\\maddo\\assetto_corsa_gym\\asseto_corsa_RL\\runs\\20261007_213914_660844_sac\\model\\final",
+      "reference_kind": "racing_line"
+    }
+  ]
+}

@@ -284,3 +284,19 @@ This project is licensed under the MIT License - see the `LICENSE` file for deta
 - Andrea Serafini (TII EuroRacing - Unimore)
 - Francesco Moretti (TII EuroRacing - Unimore)
 - Ayoub Raji (TII EuroRacing - Unimore)
+
+
+## Saved run data
+
+This repository includes the saved runs in `asseto_corsa_RL/runs/`, generated track data in
+`asseto_corsa_RL/generated/AssettoCorsaConfigs/`, and recorded laps in `output/`.
+The initial data snapshot is approximately 9.4 GB. Binary data, model checkpoints, replay
+buffers, and TensorBoard events are stored with Git LFS; CSV summaries and run configs
+remain readable on GitHub. Installed presentation tooling and process ID files stay local.
+
+Install Git LFS before cloning. In an existing checkout, download the data with:
+
+```shell
+git lfs install
+git lfs pull
+```

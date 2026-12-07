@@ -1,0 +1,11 @@
+{
+  "steps": 260971,
+  "episodes": 688,
+  "start_steps": 2000,
+  "best_progress_m": 5787.145878543957,
+  "track": "monza",
+  "car": "bmw_z4_gt3",
+  "state_dim": 125,
+  "action_dim": 3,
+  "best_reward": 5561.0473761691665
+}

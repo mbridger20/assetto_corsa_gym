@@ -1,0 +1,19 @@
+{
+  "progress_m": 2172.292483971613,
+  "lap_completed": 0,
+  "lat_rms": 0.6116161556549266,
+  "lat_max": 4.0215257902251755,
+  "lap_lat_rms": 0.6116161556549266,
+  "lap_lat_max": 4.0215257902251755,
+  "oot_events": 0,
+  "speed_mean": 50.88229160596468,
+  "success": 0,
+  "lap_started": true,
+  "lap_time_s": null,
+  "timing_mode": "flying",
+  "timing_source": null,
+  "lap_valid": false,
+  "wall_time_s": 66.3579133,
+  "reference_kind": "racing_line",
+  "termination_reason": "lateral_error"
+}

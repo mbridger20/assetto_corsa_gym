@@ -1,0 +1,51 @@
+{
+    "CAR_TRACK": 1.6635948801510563,
+    "WindSpeed": 0,
+    "CarName": "bmw_z4_gt3",
+    "TyreContactPoint_RR": [
+        45.6994514465332,
+        -10.124600410461426,
+        635.7705688476562
+    ],
+    "isCarInPit": 0,
+    "CAR_WHEELBASE": 2.5098006617571875,
+    "TyreContactPoint_FR": [
+        45.4996452331543,
+        -10.138954162597656,
+        638.2723999023438
+    ],
+    "autoShifterOn": 1,
+    "TrackConfiguration": "",
+    "penaltiesEnabled": 0,
+    "TyreContactPoint_FL": [
+        47.11238098144531,
+        -10.154976844787598,
+        638.4152221679688
+    ],
+    "WorldPosition": [
+        46.41373062133789,
+        -9.75340747833252,
+        637.171630859375
+    ],
+    "TyreContactPoint_RL": [
+        47.356475830078125,
+        -10.141060829162598,
+        635.9173583984375
+    ],
+    "TrackName": "monza",
+    "WindDirection": 359,
+    "LastSplits": [
+        0,
+        0,
+        0
+    ],
+    "TrackLength": 5758.66064453125,
+    "isCarInPitlane": 0,
+    "CAR_WHEEL_R": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.35249999165534973,
+        0.35249999165534973
+    ],
+    "TrackFullName": "monza"
+}

@@ -1,0 +1,3 @@
+ep_count,ep_steps,total_steps,packages_lost,ep_reward,speed_mean,speed_max,BestLap,terminated,LapNo_0,ep_bestLapTime
+1,76,78,0,-84.77290010126225,0.07142453212949668,0.8688032627105713,0.0,False,0.0,0
+2,54,134,0,-47.46258408775001,0.9043114525314498,2.175740957260132,0.0,False,0.0,0

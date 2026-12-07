@@ -1,0 +1,147 @@
+load_offline_data: false
+pre_train: false
+dataset_path: null
+work_dir: C:\Users\maddo\assetto_corsa_gym\asseto_corsa_RL\runs\20261207_135035_863784_validation\
+task: AssettoCorsaGym
+seed: 0
+disable_wandb: true
+wandb_entity: null
+wandb_project: sac
+wandb_silent: false
+exp_name: null
+task_title: null
+save_csv: true
+save_video: false
+save_agent: false
+action_dim: null
+steps: null
+Agent:
+  num_steps: 256
+  batch_size: 16
+  memory_size: 1000
+  offline_buffer_size: 12000000
+  use_offline_buffer: false
+  update_interval: 1
+  start_steps: 32
+  log_interval: 1
+  eval_interval: 0
+  num_eval_episodes: 1
+  checkpoint_freq: 0
+SAC:
+  gamma: 0.992
+  nstep: 3
+  policy_lr: 0.0003
+  q_lr: 0.0003
+  entropy_lr: 0.0003
+  policy_hidden_units:
+  - 256
+  - 256
+  - 256
+  q_hidden_units:
+  - 256
+  - 256
+  - 256
+  target_update_coef: 0.005
+  log_interval: 10
+DisCor:
+  error_lr: 0.0003
+  error_hidden_units:
+  - 256
+  - 256
+  - 256
+  - 256
+  tau_init: 10.0
+AssettoCorsa:
+  ego_sampling_freq: 25
+  max_episode_py_time: 600.0
+  gap_const: 12.0
+  eval_number_of_laps: 4
+  save_lap_csv: false
+  remote_machine_ip: localhost
+  ego_server_port: 2345
+  opponents_server_port: 2346
+  simulation_management_server_port: 2347
+  use_relative_actions: true
+  enable_sensors: true
+  vjoy_executed_by_server: false
+  enable_out_of_track_termination: true
+  enable_low_speed_termination: true
+  recover_car_on_done: false
+  send_reset_at_start: true
+  record_controls_from_client: false
+  enable_out_of_track_penalty: false
+  max_laps_number: null
+  enable_task_id_in_obs: false
+  penalize_actions_diff: false
+  penalize_actions_diff_coef: 0.1
+  max_steer_rate: 450.0
+  track: monza
+  car: bmw_z4_gt3
+  use_ac_out_of_track: true
+  add_previous_obs_to_state: true
+  use_reference_line_in_reward: true
+  use_target_speed: false
+  screen_capture_enable: false
+  final_image_width: 320
+  final_image_height: 240
+  color_mode: gray
+  use_obs_extra: false
+device: auto
+centerline:
+  file: data/monza-centerline.csv
+  spacing_m: 1.0
+  smooth_sigma_m: 3.0
+reference_line:
+  kind: racing_line
+  file: data/monza-racing_line.csv
+steering:
+  enabled: true
+  smoothing_time_s: 0.08
+  deadband: 0.03
+  high_speed_kmh: 120.0
+  high_speed_rate_deg_s: 180.0
+reward:
+  w_progress: 1.0
+  w_lat: 0.1
+  w_dsteer: 10.0
+  lateral_termination_m: 4.0
+  termination_penalty: 75.0
+  w_steer_rate: 0.05
+  w_steer_jerk: 0.1
+  corner_speed:
+    enabled: true
+    weight: 0.03
+    lateral_accel_m_s2: 8.0
+    braking_decel_m_s2: 8.0
+    reaction_time_s: 0.4
+    max_speed_kmh: 300.0
+    spacing_m: 5.0
+baseline:
+  use_relative_actions: false
+  target_speed_kmh: 60.0
+  max_lat_accel: 7.0
+  curvature_preview_m: 80.0
+  wheelbase_m: 2.511
+  steer_ratio: 15.0
+  steer_sign: -1
+  lookahead_base_m: 4.0
+  lookahead_gain_s: 0.5
+  lookahead_min_m: 6.0
+  lookahead_max_m: 30.0
+  speed_kp: 0.15
+  speed_ki: 0.03
+  speed_i_max: 1.0
+train:
+  continuous: false
+  recovery_interval_steps: 5000
+  stall_check_steps: 100000
+  stall_min_progress_m: 500.0
+  experiment: corner_reward_v1
+  save_replay_buffer: true
+  warm_start_critic_updates: 16
+  warm_start_keep_entropy: true
+  validation_only: true
+eval:
+  max_time_s: 400.0
+smoke:
+  throttle: 0.5

@@ -1,3 +1,13 @@
 * text=auto eol=lf
 *.bat text eol=crlf
 *.ps1  text eol=crlf
+
+# Saved training data and binary assets use Git LFS.
+asseto_corsa_RL/runs/**/*.pkl filter=lfs diff=lfs merge=lfs -text
+asseto_corsa_RL/runs/**/*.parquet filter=lfs diff=lfs merge=lfs -text
+asseto_corsa_RL/runs/**/*.pth filter=lfs diff=lfs merge=lfs -text
+asseto_corsa_RL/runs/**/*.pt filter=lfs diff=lfs merge=lfs -text
+asseto_corsa_RL/runs/**/*.png filter=lfs diff=lfs merge=lfs -text
+asseto_corsa_RL/runs/**/events.out.tfevents.* filter=lfs diff=lfs merge=lfs -text
+asseto_corsa_RL/generated/AssettoCorsaConfigs/**/*.pkl filter=lfs diff=lfs merge=lfs -text
+output/**/*.parquet filter=lfs diff=lfs merge=lfs -text

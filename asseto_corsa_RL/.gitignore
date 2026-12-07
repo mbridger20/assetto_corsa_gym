@@ -2,5 +2,8 @@ __pycache__/
 *.pyc
 .pytest_cache/
 *.egg-info/
-runs/
-generated/
+
+# Generated track data is versioned; installed tooling stays local.
+generated/*
+!generated/AssettoCorsaConfigs/
+*.pid
