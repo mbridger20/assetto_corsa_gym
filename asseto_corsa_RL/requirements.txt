@@ -1,0 +1,5 @@
+# Our additions on top of third_party/assetto_corsa_gym/requirements.txt (install that first).
+scipy        # imported by upstream reference_lap.py/track.py but missing from upstream requirements
+pyyaml
+matplotlib
+pytest

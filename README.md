@@ -112,6 +112,7 @@ We base our SAC code on [this](https://github.com/toshikwa/discor.pytorch) imple
       - Make sure to install the C++ build tools component
 
     - **Install Python using Anaconda**
+      - For a PowerShell `.venv` setup, follow the [Windows virtual environment instructions](INSTALL.md#python-virtual-environment). These use `requirements-windows.txt` to avoid dependency conflicts and the optional PyBullet build.
       ```
       conda create -n p309 python=3.9.13
       conda activate p309

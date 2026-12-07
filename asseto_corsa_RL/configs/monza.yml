@@ -1,0 +1,51 @@
+# Default task: the exact track/car and client controls verified in test_gym.ipynb.
+# Shared training/reward settings are inherited from indy.yml.
+AssettoCorsa:
+  track: monza
+  car: bmw_z4_gt3
+  remote_machine_ip: localhost
+  ego_server_port: 2345
+  simulation_management_server_port: 2347
+  ego_sampling_freq: 25
+  vjoy_executed_by_server: False
+  record_controls_from_client: False
+  screen_capture_enable: False
+  enable_task_id_in_obs: False
+  use_relative_actions: True
+  add_previous_obs_to_state: True
+  recover_car_on_done: False
+  max_steer_rate: 450.0      # steering-wheel deg/s before the additional high-speed limit
+
+centerline:
+  file: data/monza-centerline.csv
+
+reference_line:
+  kind: racing_line
+  file: data/monza-racing_line.csv
+
+steering:
+  enabled: True
+  smoothing_time_s: 0.08    # short filter on steering changes; throttle/brake remain responsive
+  deadband: 0.03
+  high_speed_kmh: 120.0
+  high_speed_rate_deg_s: 180.0
+
+reward:
+  w_dsteer: 10.0
+  w_steer_rate: 0.05
+  w_steer_jerk: 0.10
+
+Agent:
+  memory_size: 200_000
+
+baseline:
+  target_speed_kmh: 60.0
+  wheelbase_m: 2.511
+  steer_ratio: 15.0  # initial estimate; tune using the baseline, not the RL reward
+  steer_sign: -1    # checked by smoke_gym.py in the game's coordinate frame
+
+train:
+  save_replay_buffer: True
+
+smoke:
+  throttle: 0.5  # the BMW does not launch at the Miata smoke test's original 20% throttle

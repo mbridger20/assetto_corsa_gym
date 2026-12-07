@@ -23,7 +23,8 @@ class Controls(object):
     def __init__(self):
         self.onButtons = 0
         self.vj = vJoy()
-        self.vj.open()
+        if not self.vj.open():
+            raise RuntimeError("Cannot open the virtual controller. Check that it is enabled and available.")
 
         # internal state
         self.steer = 1.0        # [0, 2]
@@ -89,6 +90,9 @@ class Controls(object):
         self.update()
 
     def update(self):
+        # reset() can reuse a client after close() released its device.
+        if not self.vj.acquired and not self.vj.open():
+            raise RuntimeError("Cannot reopen the virtual controller.")
         self.setJoy(self.steer, self.acc, self.brake, self.onButtons, SCALE)
 
     def setJoy(self, valueX, valueY, valueZ, onButtons, scale):
@@ -102,4 +106,5 @@ class Controls(object):
         zPos = int(valueZ * 2 * scale)
 
         joystickPosition = self.vj.generateJoystickPosition(wAxisX= xPos, wAxisY=yPos, wAxisZ=zPos, lButtons=onButtons)
-        self.vj.update(joystickPosition)
+        if not self.vj.update(joystickPosition):
+            raise RuntimeError("Virtual controller update failed; driving commands did not reach the device.")

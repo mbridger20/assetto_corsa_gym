@@ -11,18 +11,35 @@ class vJoy(object):
         self.dll = ctypes.CDLL(CONST_DLL_VJOY)
         self.reference = reference
         self.acquired = False
+        self.dll.AcquireVJD.argtypes = [ctypes.c_uint]
+        self.dll.AcquireVJD.restype = ctypes.c_int
+        self.dll.RelinquishVJD.argtypes = [ctypes.c_uint]
+        self.dll.RelinquishVJD.restype = None
+        self.dll.UpdateVJD.argtypes = [ctypes.c_uint, ctypes.c_void_p]
+        self.dll.UpdateVJD.restype = ctypes.c_int
 
     def open(self):
+        if self.acquired:
+            return True
         if self.dll.AcquireVJD(self.reference):
             self.acquired = True
             return True
-        return False
+        owner = ""
+        if hasattr(self.dll, "GetOwnerPid"):
+            owner_pid = self.dll.GetOwnerPid(self.reference)
+            if owner_pid > 0:
+                owner = " (owned by process {})".format(owner_pid)
+        raise RuntimeError(
+            "Cannot acquire vJoy device {}{}. Close the controls in other "
+            "notebooks with client.close() or env.close(), or shut down their "
+            "kernels. Also close any vJoy feeder, then retry.".format(self.reference, owner)
+        )
 
     def close(self):
-        if self.dll.RelinquishVJD(self.reference):
+        if self.acquired:
+            self.dll.RelinquishVJD(self.reference)
             self.acquired = False
-            return True
-        return False
+        return True
 
     def generateJoystickPosition(self,
                                  wThrottle=0, wRudder=0, wAileron=0,
@@ -69,7 +86,8 @@ class vJoy(object):
         return pos
 
     def update(self, joystickPosition):
-        if self.dll.UpdateVJD(self.reference, joystickPosition):
+        position = ctypes.create_string_buffer(joystickPosition)
+        if self.dll.UpdateVJD(self.reference, position):
             return True
         return False
 

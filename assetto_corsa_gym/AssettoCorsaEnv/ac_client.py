@@ -164,14 +164,14 @@ class Client():
 
     def close(self):
         # Send disconnect message
-        if not self.vjoy_executed_by_server:
-            self.controls.set_defaults()
-            self.controls.apply_local_controls()
-        self.reply_to_server("disconnect")
-        time.sleep(0.1)
-        if self.socket:
-            self.socket.close()
-        self.socket = None
+        try:
+            self.controls.close()
+        finally:
+            self.reply_to_server("disconnect")
+            time.sleep(0.1)
+            if self.socket:
+                self.socket.close()
+            self.socket = None
 
     def step_sim(self):
         self.get_servers_input()
@@ -255,6 +255,14 @@ class DriverControls(dict):
         self["enable_gear_shift"] = 0
         self["shift_up"] = 0
         self["shift_down"] = 0
+
+    def close(self):
+        if not self.vjoy_executed_by_server and self.local_controls.vj.acquired:
+            try:
+                self.set_defaults()
+                self.apply_local_controls()
+            finally:
+                self.local_controls.close()
 
     def set_controls(self, steer, acc, brake, enable_gear_shift=False, shift_up=False, shift_down=False):
         self["steer"] = steer

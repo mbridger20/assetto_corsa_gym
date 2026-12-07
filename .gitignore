@@ -1,4 +1,8 @@
 # user
+.venv/
+.venv.backup-*/
+.python/
+.uv-cache/
 results
 data/data_sets
 archive

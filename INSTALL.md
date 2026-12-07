@@ -3,6 +3,52 @@
 Plug-in installation instructions.
 This is the installation guide for **Windows**. For **Linux**, refer to [this guide](./INSTALL_Linux.md).
 
+## Python virtual environment
+
+Use **64-bit Python 3.9** for the client dependencies. The older NumPy,
+pandas and Gym versions in this repository are incompatible with Python 3.14.
+Run these commands from the repository root in PowerShell. If `.venv` already
+exists but cannot start, rename it to a backup before creating a new one.
+The Python path below is the default location for the Python 3.9 Windows installer.
+
+```powershell
+& "$env:LOCALAPPDATA\Programs\Python\Python39\python.exe" -m venv .venv
+.\.venv\Scripts\python.exe -m pip install pip==24.0 setuptools==65.5.0 wheel==0.38.4 "cython<3"
+.\.venv\Scripts\python.exe -m pip install --no-build-isolation -r requirements-windows.txt
+.\.venv\Scripts\python.exe -m pip install torch==2.0.1 --index-url https://download.pytorch.org/whl/cu118
+.\.venv\Scripts\python.exe -m pip check
+.\.venv\Scripts\python.exe -m ipykernel install --sys-prefix --name assetto-corsa-gym --display-name "Assetto Corsa Gym (.venv)"
+```
+
+The older packaging tools are required to build Gym 0.21. Keep pip at 24.0
+and wheel at 0.38.4 for subsequent installs. `requirements-windows.txt` keeps
+the client dependencies, allows compatible newer typing extensions, and omits
+PyBullet, which is unused by the Assetto Corsa client and requires C++ Build
+Tools to compile on Python 3.9 Windows. Install PyBullet separately if you use
+the additional Bullet environments.
+
+The CUDA-enabled PyTorch command follows the
+[official PyTorch 2.0.1 installation instructions](https://pytorch.org/get-started/previous-versions/#v201)
+and can be used with an RTX 4060. Verify GPU access with:
+
+```powershell
+.\.venv\Scripts\python.exe -c "import torch; print(torch.__version__); print(torch.cuda.is_available())"
+```
+
+In VS Code, select `.venv\Scripts\python.exe` as the Python interpreter and
+notebook kernel, then restart the notebook kernel. If using Jupyter directly,
+launch it with `.\.venv\Scripts\python.exe -m jupyter lab` and select
+**Assetto Corsa Gym (.venv)**. Packages installed into another interpreter
+will not be available in this environment.
+
+If a notebook fails at `%matplotlib inline` with
+`AttributeError: 'RcParams' object has no attribute '_get'`, install the inline
+backend compatible with the pinned Matplotlib version, then **restart the kernel**:
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install matplotlib-inline==0.1.6
+```
+
 ## **1. Assetto Corsa Plugin Installation**  
 
 ### **1.1 Install vJoy**  
@@ -224,6 +270,13 @@ vjoy_executed_by_server: true
 ---
 
 ## **6. Debugging & Logs**  
+- If telemetry arrives but the car receives no throttle, check whether another
+  notebook or vJoy feeder owns the controller. Only one process can control a
+  vJoy device at a time. Call `client.close()` in `test_client.ipynb` or
+  `env.close()` in `test_gym.ipynb` before switching notebooks. If those kernels
+  loaded an older version of the code, shut them down to release the device,
+  then restart the notebook you want to use and run its cells from the top.
+  The client now reports acquisition/update failures and releases vJoy on close.
 - To modify the plugin without exiting Assetto Corsa completely, you can leave the Assetto Corsa Launcher running or use Content Manager.
 - Useful debug messages can be found in:  
   ```sh
@@ -233,4 +286,3 @@ vjoy_executed_by_server: true
   ```sh
   C:\Program Files (x86)\Steam\steamapps\common\assettocorsa\sensor_par_subprocess_log.txt
   ```
-

@@ -20,7 +20,10 @@ class TrackOccupancyGrid:
                                                          track_map['max_x'], track_map['max_y']
         self.cell_size = track_map['cell_size']
 
-        points, x_range, y_range = self.get_grid_points()
+        # Loading only needs the axis lengths. Building every (x, y) point
+        # here allocates several gigabytes for large grids such as Monza.
+        x_range = np.arange(self.min_x, self.max_x, self.cell_size)
+        y_range = np.arange(self.min_y, self.max_y, self.cell_size)
         found_base = track_map['grid']
         self.grid_map = found_base.reshape(y_range.shape[0], x_range.shape[0]).T
 
